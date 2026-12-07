@@ -1,0 +1,139 @@
+/* 应用壳：桌面单行顶栏（品牌 | 导航叠放居中 | 动作 + 语言 + 设置）；compact 为 44px 上下文顶栏 + 56px 底栏。 */
+.app { display: grid; grid-template-areas: "bar" "main"; grid-template-rows: auto 1fr; min-height: 100dvh; }
+.app-bar, .app-nav { grid-area: bar; position: sticky; top: 0; }
+.app-bar {
+  z-index: var(--z-bar);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-width: 0;
+  height: var(--h-bar);
+  padding-inline: clamp(12px, 3vw, 36px);
+  background: color-mix(in srgb, var(--c-bg) 86%, transparent);
+  backdrop-filter: blur(14px) saturate(1.15);
+  -webkit-backdrop-filter: blur(14px) saturate(1.15);
+  border-bottom: 1px solid color-mix(in srgb, var(--c-line) 85%, transparent);
+}
+.app-bar-lead, .app-actions, .app-tools { display: flex; flex: none; align-items: center; gap: var(--sp-1); }
+.app-bar-lead:empty, .app-actions:empty { display: none; }
+.app-bar-title { flex: 1; min-width: 0; overflow: hidden; font-weight: 650; text-overflow: ellipsis; white-space: nowrap; }
+.app-tools { gap: var(--sp-2); }
+
+/* 品牌：暖陶方印 + 中文名（+ 可选拉丁副名）。 */
+.app-brand { display: inline-flex; flex: none; align-items: center; gap: 9px; min-width: 0; color: var(--c-ink); text-decoration: none; white-space: nowrap; }
+.app-brand-mark { display: inline-grid; flex: none; place-items: center; width: 32px; height: 32px; overflow: hidden; border-radius: var(--r-sm); filter: drop-shadow(0 2px 5px rgba(143, 63, 39, .28)); }
+.app-brand-mark-img { display: block; width: 100%; height: 100%; }
+.app-brand-name { font: 700 1.04rem/1.2 var(--f-it); letter-spacing: .04em; }
+.app-brand-en { padding-inline-start: 9px; border-inline-start: 1px solid var(--c-line-strong); color: var(--c-accent-ink); font: italic 600 .95rem/1.2 var(--f-it); }
+.app-brand:hover .app-brand-name { color: var(--c-accent-ink); }
+
+.app-language { max-width: min(128px, 28vw); }
+.app-settings { border-radius: 50%; }
+.app-settings .ico { transition: transform var(--dur) var(--ease); }
+.app-settings:hover .ico { transform: rotate(30deg); }
+
+/* 导航与顶栏同格叠放：nav 不是 header 的后代，不受 backdrop-filter 包含块影响。 */
+.app-nav {
+  z-index: calc(var(--z-bar) + 1);
+  display: flex;
+  justify-self: center;
+  align-self: start;
+  gap: 2px;
+  margin-top: calc((var(--h-bar) - 42px) / 2);
+  padding: 3px;
+  border: 1px solid color-mix(in srgb, var(--c-line) 80%, transparent);
+  border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--c-surface-2) 70%, transparent);
+  top: calc((var(--h-bar) - 42px) / 2);
+}
+.app-nav a {
+  position: relative;
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 4px 12px;
+  border-radius: 10px;
+  color: var(--c-ink-2);
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+}
+.app-nav .ico { width: 1.05em; height: 1.05em; opacity: .8; }
+.app-nav a:hover { background: color-mix(in srgb, var(--c-surface) 80%, transparent); color: var(--c-ink); }
+/* 激活项：浮起的纸片；text-shadow 模拟加粗，切换时文字宽度不跳动。 */
+.app-nav a[aria-current="page"] { color: var(--c-accent-ink); background: var(--c-surface); text-shadow: 0 0 .55px currentColor; box-shadow: var(--sh-1), 0 0 0 1px var(--c-line); }
+.app-nav a[aria-current="page"] .ico { opacity: 1; color: var(--c-accent); }
+
+.app-main { grid-area: main; width: min(100%, 1240px); min-width: 0; margin-inline: auto; padding: var(--sp-5) clamp(12px, 3vw, 32px) 56px; }
+
+/* 视图公共容器：页头、工具栏、控件列、纸面面板与空态。 */
+.view-layout { display: grid; grid-template-columns: minmax(220px, var(--w-sidebar)) minmax(0, 1fr); gap: var(--sp-5); }
+.view-sidebar { min-width: 0; align-self: start; }
+.view-content { min-width: 0; width: min(100%, var(--w-read)); margin-inline: auto; }
+.view-header { margin-block: 0 var(--sp-5); }
+.view-header h1 { margin: 0 0 var(--sp-1); font-size: var(--fs-xl); line-height: 1.25; }
+.view-header p { margin: 0; color: var(--c-ink-2); }
+.view-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); margin-bottom: var(--sp-4); }
+.view-controls { display: grid; gap: var(--sp-2); }
+.view-controls label { display: flex; align-items: center; gap: var(--sp-2); min-height: 34px; }
+.view-controls select { margin-inline-start: auto; }
+.view-pane, .view-empty { padding: clamp(14px, 3vw, 24px); border: 1px solid var(--c-line); border-radius: var(--r-lg); background: var(--c-surface); box-shadow: var(--sh-1); }
+.view-empty { color: var(--c-ink-2); }
+.view-empty :is(h1, h2) { margin-block: 0 var(--sp-2); color: var(--c-ink); }
+.view-empty p { margin-block: var(--sp-2) 0; }
+
+/* 窄桌面 / 平板：导航只留图标与文字的紧凑间距，品牌只留徽标。 */
+@media (max-width: 1040px) {
+  .app-brand-name, .app-brand-en { display: none; }
+  .app-nav a { padding-inline: 9px; }
+}
+
+@media (max-width: 740px) {
+  html { scroll-padding-bottom: calc(var(--tabbar-offset) + 16px); }
+  .app-bar { gap: var(--sp-1); padding: var(--safe-t) max(8px, env(safe-area-inset-right)) 0 max(8px, env(safe-area-inset-left)); }
+  .app-bar .icon-btn { width: var(--hit); height: var(--hit); }
+  /* 品牌与语言切换只在视图请求时显示（词典首页）；其他页显示视图标题。 */
+  .app-brand, .app-language { display: none; }
+  .app-bar[data-brand] .app-brand { display: inline-flex; }
+  .app-bar[data-brand] .app-brand-name { display: inline; }
+  .app-bar[data-brand] .app-language { display: block; }
+  .app-bar[data-brand] .app-bar-title { visibility: hidden; }
+  .app-bar-title { padding-inline-start: var(--sp-2); font-size: var(--fs-md); }
+  .app-bar-lead:not(:empty) + .app-brand + .app-bar-title { padding-inline-start: 0; }
+
+  .app-nav {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: var(--z-tabbar); justify-self: stretch; align-self: end;
+    display: grid;
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+    gap: 0;
+    margin: 0;
+    padding: 0 env(safe-area-inset-right) var(--safe-b) env(safe-area-inset-left);
+    border: 0;
+    border-top: 1px solid var(--c-line);
+    border-radius: 0;
+    background: var(--c-glass);
+    backdrop-filter: blur(16px) saturate(1.2);
+    -webkit-backdrop-filter: blur(16px) saturate(1.2);
+    transition: transform var(--dur) var(--ease);
+  }
+  .app-nav a[data-compact-hidden] { display: none; }
+  .app-nav a { flex-direction: column; gap: 3px; height: calc(var(--h-tabbar) - 1px); min-height: 0; padding: 4px 1px; border-radius: 0; font-size: var(--fs-xs); }
+  .app-nav .ico { width: 20px; height: 20px; }
+  .app-nav a[aria-current="page"] { background: color-mix(in srgb, var(--c-accent-soft) 65%, transparent); box-shadow: none; }
+  .app-nav a:focus-visible { outline-offset: -2px; }
+  html[data-chrome="collapsed"] .app-nav { transform: translateY(100%); }
+  html[data-immersive] :is(.app-bar, .app-nav) { display: none; }
+
+  .app-main { padding: var(--sp-4) 12px calc(var(--h-tabbar) + var(--safe-b) + 16px); }
+  html[data-immersive] .app-main { padding: 0; }
+  .view-layout { grid-template-columns: minmax(0, 1fr); gap: var(--sp-4); }
+}

@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "params": {
+    "desiredRetention": 0.94,
+    "dailyNewLimit": 10,
+    "dailyReviewLimit": 80,
+    "learningStepsMin": [
+      0.5,
+      6
+    ],
+    "relearningStepsMin": [
+      10
+    ],
+    "maxIntervalDays": 365,
+    "rolloverHour": 3,
+    "weights": [
+      0.212,
+      1.2931,
+      2.3065,
+      8.2956,
+      6.4133,
+      0.8334,
+      3.0194,
+      0.001,
+      1.8722,
+      0.1666,
+      0.796,
+      1.4835,
+      0.0614,
+      0.2629,
+      1.6483,
+      0.6014,
+      1.8729,
+      0.5425,
+      0.0912,
+      0.0658,
+      0.1542
+    ]
+  },
+  "srs_cards": [
+    {
+      "id": "m03:g:U3.1:1",
+      "type": "group",
+      "refId": "U3.1:1",
+      "moduleKey": "m03",
+      "meta": {
+        "title": "Al mercato",
+        "sceneId": "U3.1",
+        "groupId": "U3.1-g1"
+      },
+      "sentenceIds": [
+        "U3.1-01",
+        "U3.1-02"
+      ],
+      "status": "graduated",
+      "resumeStatus": "relearning",
+      "stepIndex": 0,
+      "stepMode": null,
+      "dueAt": 1768911000000,
+      "lastReviewAt": 1768910400000,
+      "stability": 1.425309620962548,
+      "difficulty": 7.0269895692968385
+    },
+    {
+      "id": "m03:s:U3.1-01",
+      "type": "sentence",
+      "refId": "U3.1-01",
+      "moduleKey": "m03",
+      "meta": {},
+      "sentenceIds": [],
+      "status": "new",
+      "resumeStatus": null,
+      "stepIndex": null,
+      "stepMode": null,
+      "dueAt": null,
+      "lastReviewAt": null,
+      "stability": 0,
+      "difficulty": 0
+    },
+    {
+      "id": "m03:w:il mercato",
+      "type": "word",
+      "refId": "il mercato",
+      "moduleKey": "m03",
+      "meta": {},
+      "sentenceIds": [],
+      "status": "learning",
+      "resumeStatus": null,
+      "stepIndex": 0,
+      "stepMode": null,
+      "dueAt": 1768046430000,
+      "lastReviewAt": 1768046400000,
+      "stability": 0.08335671711031604,
+      "difficulty": 8.806304468856837
+    }
+  ],
+  "sentence_pass": [
+    "U3.1-01",
+    "U3.1-02",
+    "unindexed-sentence"
+  ],
+  "notebooks": [
+    {
+      "id": "nb_words",
+      "name": "生词本",
+      "mode": "word",
+      "items": []
+    },
+    {
+      "id": "nb_sentences",
+      "name": "金句本",
+      "mode": "sentence",
+      "items": []
+    },
+    {
+      "id": "nb_1",
+      "name": "Mercato 市场",
+      "mode": "mixed",
+      "items": [
+        "m03:g:U3.1:1",
+        "m03:s:U3.1-01",
+        "m03:w:il mercato"
+      ]
+    }
+  ],
+  "nextNotebookId": 2,
+  "revlog": [
+    {
+      "ts": 1768046400000,
+      "cardId": "m03:g:U3.1:1",
+      "rating": 4,
+      "stateBefore": "new",
+      "stateAfter": "review",
+      "scheduledDays": 4,
+      "isNew": true
+    },
+    {
+      "ts": 1768910400000,
+      "cardId": "m03:g:U3.1:1",
+      "rating": 1,
+      "stateBefore": "review",
+      "stateAfter": "relearning",
+      "scheduledDays": 0.006944444444444444,
+      "isNew": false
+    },
+    {
+      "ts": 1768046400000,
+      "cardId": "m03:w:il mercato",
+      "rating": 1,
+      "stateBefore": "new",
+      "stateAfter": "learning",
+      "scheduledDays": 0.00034722222222222224,
+      "isNew": true
+    },
+    {
+      "ts": 1768046400000,
+      "cardId": "m03:w:il mercato",
+      "rating": 1,
+      "stateBefore": "learning",
+      "stateAfter": "learning",
+      "scheduledDays": 0.00034722222222222224,
+      "isNew": false
+    }
+  ]
+}

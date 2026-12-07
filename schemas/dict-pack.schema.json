@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "itpk.dict-pack",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "schemaVersion",
+    "packId",
+    "title",
+    "entries"
+  ],
+  "properties": {
+    "format": {
+      "const": "itpk.dict-pack"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "packId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+$(?![\\s\\S])"
+    },
+    "title": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "targetLang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,8}(?:-[A-Za-z0-9]{1,8})*$(?![\\s\\S])"
+    },
+    "nativeLang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,8}(?:-[A-Za-z0-9]{1,8})*$(?![\\s\\S])"
+    },
+    "courseId": {
+      "type": "string",
+      "pattern": "^(?!(?:[Cc][Oo][Nn]|[Pp][Rr][Nn]|[Aa][Uu][Xx]|[Nn][Uu][Ll]|(?:[Cc][Oo][Mm]|[Ll][Pp][Tt])[1-9¹²³])(?:\\.|$))[A-Za-z0-9_.-]*[A-Za-z0-9_-]$(?![\\s\\S])"
+    },
+    "license": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "sourceUrl": {
+      "type": "string"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "word"
+        ],
+        "properties": {
+          "word": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "lemma": {
+            "type": "string"
+          },
+          "pos": {
+            "type": "string"
+          },
+          "gender": {
+            "type": "string"
+          },
+          "article": {
+            "type": "string"
+          },
+          "ipa": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "audio": {
+            "type": "string"
+          },
+          "formOf": {
+            "type": "string"
+          },
+          "formDescription": {
+            "type": "string"
+          },
+          "formDescriptionEn": {
+            "type": "string"
+          },
+          "alternativeOf": {
+            "type": "string"
+          },
+          "zh": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "en": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "forms": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 50000
+    }
+  }
+}

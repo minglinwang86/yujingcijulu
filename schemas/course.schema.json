@@ -1,0 +1,775 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "itpk.course",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "schemaVersion",
+    "courseId",
+    "title",
+    "targetLang",
+    "nativeLang",
+    "version"
+  ],
+  "properties": {
+    "format": {
+      "const": "itpk.course"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "courseId": {
+      "type": "string",
+      "pattern": "^(?!(?:[Cc][Oo][Nn]|[Pp][Rr][Nn]|[Aa][Uu][Xx]|[Nn][Uu][Ll]|(?:[Cc][Oo][Mm]|[Ll][Pp][Tt])[1-9¹²³])(?:\\.|$))[A-Za-z0-9_.-]*[A-Za-z0-9_-]$(?![\\s\\S])"
+    },
+    "title": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "targetLang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,8}(?:-[A-Za-z0-9]{1,8})*$(?![\\s\\S])"
+    },
+    "nativeLang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,8}(?:-[A-Za-z0-9]{1,8})*$(?![\\s\\S])"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "author": {
+      "type": "string"
+    },
+    "license": {
+      "type": "string"
+    },
+    "defaultAddress": {
+      "type": "string"
+    },
+    "levelRange": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "A1",
+          "A2",
+          "B1",
+          "B2",
+          "C1",
+          "C2"
+        ]
+      }
+    },
+    "grammarBookId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+$(?![\\s\\S])"
+    },
+    "dictPath": {
+      "type": "string",
+      "pattern": "^(?!(?:[Cc][Oo][Nn]|[Pp][Rr][Nn]|[Aa][Uu][Xx]|[Nn][Uu][Ll]|(?:[Cc][Oo][Mm]|[Ll][Pp][Tt])[1-9¹²³])(?:[./]|$))[^/\\\\:%?#<>|*\"\\u0000-\\u001f\\u007f-\\u009f]*[^/\\\\:%?#<>|*\" .\\u0000-\\u001f\\u007f-\\u009f](?:/(?!(?:[Cc][Oo][Nn]|[Pp][Rr][Nn]|[Aa][Uu][Xx]|[Nn][Uu][Ll]|(?:[Cc][Oo][Mm]|[Ll][Pp][Tt])[1-9¹²³])(?:[./]|$))[^/\\\\:%?#<>|*\"\\u0000-\\u001f\\u007f-\\u009f]*[^/\\\\:%?#<>|*\" .\\u0000-\\u001f\\u007f-\\u009f])*$(?![\\s\\S])"
+    },
+    "stats": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "modules",
+        "scenes",
+        "sentences",
+        "vocab"
+      ],
+      "properties": {
+        "modules": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "scenes": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "sentences": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "vocab": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "modules": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/moduleMeta"
+      }
+    },
+    "modulesData": {
+      "anyOf": [
+        {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^(?!(?:[Cc][Oo][Nn]|[Pp][Rr][Nn]|[Aa][Uu][Xx]|[Nn][Uu][Ll]|(?:[Cc][Oo][Mm]|[Ll][Pp][Tt])[1-9¹²³])(?:\\.|$))[A-Za-z0-9_.-]*[A-Za-z0-9_-]$(?![\\s\\S])"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/moduleData"
+          }
+        },
+        {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/moduleData"
+          },
+          "minItems": 1
+        }
+      ]
+    }
+  },
+  "dependentSchemas": {
+    "modulesData": {
+      "type": "object",
+      "required": [
+        "modules"
+      ],
+      "properties": {
+        "modules": {
+          "type": "array",
+          "minItems": 1
+        },
+        "dictPath": false
+      }
+    }
+  },
+  "$defs": {
+    "moduleMeta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "order",
+        "title",
+        "dataPath",
+        "sentenceCount",
+        "sceneCount"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(?!(?:[Cc][Oo][Nn]|[Pp][Rr][Nn]|[Aa][Uu][Xx]|[Nn][Uu][Ll]|(?:[Cc][Oo][Mm]|[Ll][Pp][Tt])[1-9¹²³])(?:\\.|$))[A-Za-z0-9_.-]*[A-Za-z0-9_-]$(?![\\s\\S])"
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "title": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "level": {
+          "type": "string"
+        },
+        "dataPath": {
+          "type": "string",
+          "pattern": "^(?!(?:[Cc][Oo][Nn]|[Pp][Rr][Nn]|[Aa][Uu][Xx]|[Nn][Uu][Ll]|(?:[Cc][Oo][Mm]|[Ll][Pp][Tt])[1-9¹²³])(?:[./]|$))[^/\\\\:%?#<>|*\"\\u0000-\\u001f\\u007f-\\u009f]*[^/\\\\:%?#<>|*\" .\\u0000-\\u001f\\u007f-\\u009f](?:/(?!(?:[Cc][Oo][Nn]|[Pp][Rr][Nn]|[Aa][Uu][Xx]|[Nn][Uu][Ll]|(?:[Cc][Oo][Mm]|[Ll][Pp][Tt])[1-9¹²³])(?:[./]|$))[^/\\\\:%?#<>|*\"\\u0000-\\u001f\\u007f-\\u009f]*[^/\\\\:%?#<>|*\" .\\u0000-\\u001f\\u007f-\\u009f])*$(?![\\s\\S])"
+        },
+        "sentenceCount": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "sceneCount": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "groupCount": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "moduleData": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "module",
+        "scenes"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "courseId": {
+          "type": "string",
+          "pattern": "^(?!(?:[Cc][Oo][Nn]|[Pp][Rr][Nn]|[Aa][Uu][Xx]|[Nn][Uu][Ll]|(?:[Cc][Oo][Mm]|[Ll][Pp][Tt])[1-9¹²³])(?:\\.|$))[A-Za-z0-9_.-]*[A-Za-z0-9_-]$(?![\\s\\S])"
+        },
+        "moduleId": {
+          "type": "string",
+          "pattern": "^(?!(?:[Cc][Oo][Nn]|[Pp][Rr][Nn]|[Aa][Uu][Xx]|[Nn][Uu][Ll]|(?:[Cc][Oo][Mm]|[Ll][Pp][Tt])[1-9¹²³])(?:\\.|$))[A-Za-z0-9_.-]*[A-Za-z0-9_-]$(?![\\s\\S])"
+        },
+        "module": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "key",
+            "title"
+          ],
+          "properties": {
+            "key": {
+              "type": "string",
+              "pattern": "^(?!(?:[Cc][Oo][Nn]|[Pp][Rr][Nn]|[Aa][Uu][Xx]|[Nn][Uu][Ll]|(?:[Cc][Oo][Mm]|[Ll][Pp][Tt])[1-9¹²³])(?:\\.|$))[A-Za-z0-9_.-]*[A-Za-z0-9_-]$(?![\\s\\S])"
+            },
+            "title": {
+              "type": "string"
+            },
+            "no": {
+              "type": "number"
+            },
+            "positioning": {
+              "type": "string"
+            },
+            "defaultAddress": {
+              "type": "string"
+            },
+            "contentVersion": {
+              "type": "string"
+            },
+            "builtAt": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "audioEngine": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "engine",
+                    "model"
+                  ],
+                  "properties": {
+                    "engine": {
+                      "type": "string"
+                    },
+                    "model": {
+                      "type": "string"
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "path",
+                  "sha256"
+                ],
+                "properties": {
+                  "path": {
+                    "type": "string"
+                  },
+                  "sha256": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "stats": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "scenes",
+            "groups",
+            "sentences"
+          ],
+          "properties": {
+            "scenes": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "groups": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "sentences": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "withAudio": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "withBreakdown": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "vocabTables": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "vocabRows": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "vocabAudio": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            }
+          }
+        },
+        "scenes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/scene"
+          }
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "sceneId",
+              "title",
+              "headers",
+              "rows"
+            ],
+            "properties": {
+              "sceneId": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "title": {
+                "type": "string"
+              },
+              "headers": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "rows": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "dict": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "e"
+          ],
+          "properties": {
+            "source": {
+              "type": "string"
+            },
+            "license": {
+              "type": "string"
+            },
+            "coverage": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "number"
+              }
+            },
+            "e": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "p"
+                  ],
+                  "properties": {
+                    "p": {
+                      "type": "string"
+                    },
+                    "g": {
+                      "type": "string"
+                    },
+                    "ipa": {
+                      "type": "string"
+                    },
+                    "fm": {
+                      "type": "string"
+                    },
+                    "of": {
+                      "type": "string"
+                    },
+                    "fd": {
+                      "type": "string"
+                    },
+                    "fe": {
+                      "type": "string"
+                    },
+                    "alt": {
+                      "type": "string"
+                    },
+                    "gl": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "audio": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "src"
+          ],
+          "properties": {
+            "src": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "present": {
+              "type": "boolean"
+            },
+            "say": {
+              "type": "string"
+            },
+            "voiceName": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "voiceGender": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "vocab",
+        "groups"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "title": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "titleIt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "intro": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "flags": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "priority",
+            "optional"
+          ],
+          "properties": {
+            "priority": {
+              "type": "boolean"
+            },
+            "optional": {
+              "type": "boolean"
+            }
+          }
+        },
+        "vocab": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "term",
+              "lemma",
+              "zh"
+            ],
+            "properties": {
+              "term": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "lemma": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "zh": {
+                "type": "string"
+              },
+              "article": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "gender": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "tip": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "pos": {
+                "type": "string"
+              },
+              "posRaw": {
+                "type": "string"
+              },
+              "plural": {
+                "type": "boolean"
+              },
+              "audio": {
+                "$ref": "#/$defs/audio"
+              }
+            }
+          }
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "title",
+              "sentences"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "title": {
+                "type": "string"
+              },
+              "ordinal": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "tier": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "declaredCount": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "sentences": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/sentence"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sentence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "it",
+        "zh"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "it": {
+          "type": "string"
+        },
+        "zh": {
+          "type": "string"
+        },
+        "seq": {
+          "type": "number"
+        },
+        "role": {
+          "type": "string"
+        },
+        "roleRaw": {
+          "type": "string"
+        },
+        "dir": {
+          "type": "string"
+        },
+        "register": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "q": {
+          "type": "string"
+        },
+        "address": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "addressRaw": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tip": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "audio": {
+          "$ref": "#/$defs/audio"
+        },
+        "breakdown": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "text",
+                  "note"
+                ],
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  },
+                  "note": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "grammar_breakdown": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "text",
+                  "note"
+                ],
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  },
+                  "note": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "grammarTags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

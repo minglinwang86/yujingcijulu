@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "itpk.phrase-pack",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "schemaVersion",
+    "packId",
+    "title",
+    "targetLang",
+    "nativeLang",
+    "groups"
+  ],
+  "properties": {
+    "format": {
+      "const": "itpk.phrase-pack"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "packId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+$(?![\\s\\S])"
+    },
+    "title": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "targetLang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,8}(?:-[A-Za-z0-9]{1,8})*$(?![\\s\\S])"
+    },
+    "nativeLang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,8}(?:-[A-Za-z0-9]{1,8})*$(?![\\s\\S])"
+    },
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "level",
+          "phrases"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "level": {
+            "type": "string"
+          },
+          "phrases": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "it",
+                "zh",
+                "level",
+                "register",
+                "exampleIt",
+                "exampleZh",
+                "note"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "it": {
+                  "type": "string"
+                },
+                "zh": {
+                  "type": "string"
+                },
+                "register": {
+                  "type": "string"
+                },
+                "exampleIt": {
+                  "type": "string"
+                },
+                "exampleZh": {
+                  "type": "string"
+                },
+                "note": {
+                  "type": "string"
+                },
+                "level": {
+                  "enum": [
+                    "A1",
+                    "A2",
+                    "B1",
+                    "B2",
+                    "C1",
+                    "C2"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

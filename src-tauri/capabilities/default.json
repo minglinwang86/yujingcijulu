@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Core capabilities for the main study window",
+  "windows": ["main"],
+  "permissions": ["core:default", "core:app:allow-exit"]
+}

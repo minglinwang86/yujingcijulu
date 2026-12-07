@@ -1,0 +1,1852 @@
+{
+  "format": "itpk.phrase-pack",
+  "schemaVersion": 1,
+  "packId": "it_phrases_a1_b1_v1",
+  "targetLang": "it-IT",
+  "nativeLang": "zh-CN",
+  "title": "意大利语高频实用短语与搭配（A1–B1）",
+  "groups": [
+    {
+      "id": "daily_reactions",
+      "title": "日常高频反应与口语灵魂词",
+      "level": "A1-B1",
+      "phrases": [
+        {
+          "id": "ph-001",
+          "it": "Ci mancherebbe!",
+          "zh": "哪里的话／那是当然",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Grazie per avermi accompagnata a casa. — Ma ci mancherebbe!",
+          "exampleZh": "谢谢你送我回家。——哪里的话！",
+          "note": "朋友道谢时，这句表示「帮这点忙理所当然」。Ci mancherebbe che dovessi pagare io! 则是在强烈反对自己来付。"
+        },
+        {
+          "id": "ph-002",
+          "it": "Figurati!",
+          "zh": "别客气／没事儿",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Scusa se ti ho svegliato. — Figurati, ero già in piedi.",
+          "exampleZh": "抱歉吵醒你了。——没事儿，我已经起床了。",
+          "note": "对熟人说 figurati，对用 Lei 称呼的人可说 si figuri。用反讽语气时，figurati 也可表示不相信。"
+        },
+        {
+          "id": "ph-003",
+          "it": "Non importa.",
+          "zh": "没关系／不要紧",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Ho preso quello blu perché il nero era finito. — Non importa, mi piace anche blu.",
+          "exampleZh": "黑色卖完了，我就买了蓝色的。——没关系，蓝色我也喜欢。",
+          "note": "这里的 importare 是「要紧」。句末用降调可安抚对方，语气过硬也可能听起来像是想结束话题。"
+        },
+        {
+          "id": "ph-004",
+          "it": "Va bene così.",
+          "zh": "这样就行了",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Ti verso ancora un po' d'acqua? — No, grazie, va bene così.",
+          "exampleZh": "再给你倒点水吗？——不用了，谢谢，这样就好。",
+          "note": "così 指眼前的状态，可请对方停在当前的分量，也可确认安排无需再调整。"
+        },
+        {
+          "id": "ph-005",
+          "it": "Magari!",
+          "zh": "那就太好了！／但愿如此！",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Ti piacerebbe avere il venerdì libero? — Magari!",
+          "exampleZh": "你想周五休息吗？——那就太好了！",
+          "note": "单独感叹表达愿望。放进陈述句可表示可能或提议，如 Magari domani piove 和 Magari ci vediamo domani。"
+        },
+        {
+          "id": "ph-006",
+          "it": "Dipende.",
+          "zh": "看情况／那得看……",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Vieni in macchina o in treno? — Dipende. Se c'è traffico, prendo il treno.",
+          "exampleZh": "你开车来还是坐火车来？——看情况。要是堵车，我就坐火车。",
+          "note": "独立回答表示还没定。说出决定因素时接 da，如 Dipende dal traffico；接从句可说 Dipende da quanto traffico c'è。"
+        },
+        {
+          "id": "ph-007",
+          "it": "Certo!",
+          "zh": "当然／可以啊",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Posso sedermi qui? — Certo, il posto è libero.",
+          "exampleZh": "我可以坐这儿吗？——当然，这儿没人。",
+          "note": "单独回答可同意请求或肯定事实。要进一步强调肯定也常说 Certo che sì。"
+        },
+        {
+          "id": "ph-008",
+          "it": "D'accordo.",
+          "zh": "好／我同意",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Ci vediamo davanti al cinema alle otto. — D'accordo.",
+          "exampleZh": "我们八点在电影院门口见。——好。",
+          "note": "作为答复是接受安排。说「同意某人」时用 essere d'accordo con qualcuno。"
+        },
+        {
+          "id": "ph-009",
+          "it": "Come no!",
+          "zh": "当然可以！／当然啦！",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Posso portare anche mia sorella? — Come no! C'è posto per tutti.",
+          "exampleZh": "我妹妹也能来吗？——当然可以！地方够。",
+          "note": "热情应答时是肯定。若拖长语调，常是在反讽，如 Sì, come no! 要结合上下文判断。"
+        },
+        {
+          "id": "ph-010",
+          "it": "Ma dai!",
+          "zh": "不会吧！／得了吧！",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Ho trovato un biglietto per dieci euro. — Ma dai! Dove l'hai preso?",
+          "exampleZh": "我找到了一张十欧元的票。——不会吧！你在哪儿买的？",
+          "note": "这里的 dai 用来表达惊讶。语调压低时也能表示不赞同或不耐烦，和熟人用最自然。"
+        },
+        {
+          "id": "ph-011",
+          "it": "Davvero?",
+          "zh": "真的？",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Sara viene a trovarci domani. — Davvero? Non lo sapevo!",
+          "exampleZh": "萨拉明天来看我们。——真的？我还不知道呢！",
+          "note": "独立升调表示惊讶或求证。放进句中可强化语气，如 Mi piace davvero。"
+        },
+        {
+          "id": "ph-012",
+          "it": "Sul serio?",
+          "zh": "说真的？／你是认真的？",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Ho venduto la bici per cinque euro. — Sul serio? Solo cinque?",
+          "exampleZh": "我把自行车卖了五欧元。——真的？才五欧？",
+          "note": "固定用 sul。放在动词后也可表示「当真」，如 Dico sul serio。"
+        },
+        {
+          "id": "ph-013",
+          "it": "Meno male!",
+          "zh": "还好！／幸亏！",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Ho ritrovato il portafoglio. Era nello zaino. — Meno male!",
+          "exampleZh": "钱包找到了，在背包里。——还好！",
+          "note": "事情让人松一口气时用。说出让人庆幸的事实可接 che，如 Meno male che era nello zaino。"
+        },
+        {
+          "id": "ph-014",
+          "it": "Che peccato!",
+          "zh": "太可惜了！",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "La mostra è finita ieri. — Che peccato! Volevo andarci domenica.",
+          "exampleZh": "展览昨天结束了。——太可惜了！我本来想周日去。",
+          "note": "peccato 在这里表示遗憾。想说清遗憾的事，可用 È un peccato che 加虚拟式。"
+        },
+        {
+          "id": "ph-015",
+          "it": "Pazienza!",
+          "zh": "没办法／那就算了吧",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Non ci sono più biglietti per stasera. — Pazienza, ci andiamo un'altra volta.",
+          "exampleZh": "今晚没票了。——那就算了吧，我们改天去。",
+          "note": "单独说表示接受无法改变的结果。想请人耐心等候时说 Abbia pazienza 或 Abbi pazienza。"
+        },
+        {
+          "id": "ph-016",
+          "it": "Per fortuna",
+          "zh": "幸好；幸运的是",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Per fortuna avevo una chiave di riserva, così sono riuscita a entrare.",
+          "exampleZh": "幸好我有把备用钥匙，这才进得了门。",
+          "note": "常放在句首评价一件有利的事。meno male 更常作为听到好消息后的独立反应。"
+        },
+        {
+          "id": "ph-017",
+          "it": "Non c'è problema.",
+          "zh": "没问题／不碍事",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Ti dispiace se arrivo un po' più tardi? — No, non c'è problema.",
+          "exampleZh": "我晚一点到，你介意吗？——不介意，没问题。",
+          "note": "常用来接受请求或变更。c'è 是 ci è 的省音形式，è 要带重音。"
+        },
+        {
+          "id": "ph-018",
+          "it": "Come mai?",
+          "zh": "怎么会这样？／为什么呢？",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Oggi non prendo la macchina. — Come mai? — È dal meccanico.",
+          "exampleZh": "我今天不开车。——怎么了？——车在修理厂呢。",
+          "note": "问原因时常带好奇或意外。可独立追问，也可说 Come mai oggi non guidi?"
+        },
+        {
+          "id": "ph-019",
+          "it": "Come vuoi.",
+          "zh": "随你／按你的意思来",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Possiamo restare a casa stasera? — Come vuoi, per me va bene.",
+          "exampleZh": "我们今晚可以待在家里吗？——随你，我都行。",
+          "note": "对熟人把决定交给对方。语调平淡或偏冷时，可能听起来像是勉强同意。"
+        },
+        {
+          "id": "ph-020",
+          "it": "Fai pure.",
+          "zh": "尽管做／请便",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Posso aprire la finestra? — Fai pure.",
+          "exampleZh": "我能开窗吗？——请便。",
+          "note": "pure 放在祈使词后，表示「不用顾虑」。对用 Lei 称呼的人可说 Faccia pure。"
+        },
+        {
+          "id": "ph-021",
+          "it": "Niente male!",
+          "zh": "挺不错的！",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Allora, com'era la pizza? — Niente male! Ci tornerei.",
+          "exampleZh": "披萨怎么样？——挺不错的！我还会再去。",
+          "note": "用否定说法给出正面评价。语气热烈时可以是真心夸奖，平淡时只是说还不错。"
+        },
+        {
+          "id": "ph-022",
+          "it": "Non vedo l'ora!",
+          "zh": "我等不及了／好期待！",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Domani andiamo finalmente al mare. — Non vedo l'ora!",
+          "exampleZh": "明天终于要去海边了。——好期待！",
+          "note": "期待自己做某事时用 non vedere l'ora di 加不定式，如 Non vedo l'ora di partire。"
+        },
+        {
+          "id": "ph-023",
+          "it": "Boh!",
+          "zh": "我也不知道！",
+          "level": "A2",
+          "register": "口语/随意",
+          "exampleIt": "A che ora chiude il negozio? — Boh, controlliamo online.",
+          "exampleZh": "商店几点关门？——我也不知道，上网查查吧。",
+          "note": "常见于熟人对话。回答需要认真对待的问题时，可改说 Non lo so，语气更稳妥。"
+        },
+        {
+          "id": "ph-024",
+          "it": "Mah!",
+          "zh": "嗯……／这可不好说",
+          "level": "B1",
+          "register": "口语/随意",
+          "exampleIt": "Secondo te questo divano entra in ascensore? — Mah, prendiamo le misure.",
+          "exampleZh": "你觉得这沙发能放进电梯吗？——这可不好说，量一下吧。",
+          "note": "boh 强调「不知道」，mah 更常传达「我拿不准／我有点怀疑」。"
+        },
+        {
+          "id": "ph-025",
+          "it": "Mica tanto.",
+          "zh": "也没那么……／不怎么……",
+          "level": "B1",
+          "register": "口语/随意",
+          "exampleIt": "È lontano da qui? — Mica tanto, dieci minuti a piedi.",
+          "exampleZh": "离这儿远吗？——也没多远，走路十分钟。",
+          "note": "常用来降低或反驳对方暗示的程度。放进完整句可说 Non è mica tanto lontano。"
+        },
+        {
+          "id": "ph-026",
+          "it": "Non proprio.",
+          "zh": "不完全是／也不太……",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Hai finito il trasloco? — Non proprio, mi restano ancora due scatoloni.",
+          "exampleZh": "你搬完家了吗？——还没全搬完，还有两大箱。",
+          "note": "用来给出有保留的否定。回答「都做完了吗」之类的问题时，常让人预期后面会补充说明。"
+        },
+        {
+          "id": "ph-027",
+          "it": "Per niente.",
+          "zh": "一点也不／完全没有",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Ti ha dato fastidio la musica? — Per niente, non l'ho nemmeno sentita.",
+          "exampleZh": "音乐吵到你了吗？——一点也没有，我甚至没听见。",
+          "note": "单独回答可强化否定。放进句中常与 non 同用，如 Non mi ha dato fastidio per niente。"
+        },
+        {
+          "id": "ph-028",
+          "it": "Senz'altro.",
+          "zh": "当然／一定",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Mi avvisi quando arriva il pacco? — Senz'altro.",
+          "exampleZh": "包裹到了你告诉我一声？——一定。",
+          "note": "senz' 与 altro 用撇号相连。答应请求时比单说 sì 更明确，也可在陈述中表示「肯定」。"
+        },
+        {
+          "id": "ph-029",
+          "it": "Per carità!",
+          "zh": "可别！／千万别！",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Gli dico che può fermarsi a cena? — Per carità! Dobbiamo uscire tra mezz'ora.",
+          "exampleZh": "我跟他说可以留下吃晚饭？——可别！我们半小时后就要出门。",
+          "note": "单独喊出时可以是强烈阻止。句中带让步也能表示「话是这么说」，如 È bravo, per carità, ma ha poca esperienza。"
+        },
+        {
+          "id": "ph-030",
+          "it": "Neanche per sogno!",
+          "zh": "想都别想！／绝对不！",
+          "level": "B1",
+          "register": "口语/随意",
+          "exampleIt": "Vai in bici con questa pioggia? — Neanche per sogno! Prendo l'autobus.",
+          "exampleZh": "雨下成这样你还骑车？——绝对不！我坐公交。",
+          "note": "是一整块强烈否定，多用于熟人间或带玩笑语气。对陌生人拒绝请求时，Preferirei di no 更缓和。"
+        }
+      ]
+    },
+    {
+      "id": "time_and_plans",
+      "title": "时间、约会与安排搭配",
+      "level": "A1-B1",
+      "phrases": [
+        {
+          "id": "ph-031",
+          "it": "In orario",
+          "zh": "准时；按预定时刻",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Il treno è partito in orario, alle sette e venti.",
+          "exampleZh": "火车准点发车了，是七点二十分。",
+          "note": "参照时刻表或约定时间。问是否赶得及办事时，in tempo 更贴切。"
+        },
+        {
+          "id": "ph-032",
+          "it": "In ritardo",
+          "zh": "迟到；晚点",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Sono in ritardo di dieci minuti, cominciate pure senza di me.",
+          "exampleZh": "我要晚到十分钟，你们先开始吧。",
+          "note": "说明迟了多久用 di 加时长，如 in ritardo di dieci minuti。"
+        },
+        {
+          "id": "ph-033",
+          "it": "In anticipo",
+          "zh": "提前；比预定时间早",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Sono arrivata con venti minuti di anticipo, quindi prendo un caffè qui vicino.",
+          "exampleZh": "我早到了二十分钟，就在附近喝杯咖啡。",
+          "note": "可说 arrivare in anticipo。说明早了多久时，con venti minuti di anticipo 很自然。"
+        },
+        {
+          "id": "ph-034",
+          "it": "In tempo",
+          "zh": "及时；来得及",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Siamo arrivati in tempo per l'ultimo autobus.",
+          "exampleZh": "我们赶上了末班公交车。",
+          "note": "in tempo per 后面可接要赶上的事或要做的动作，如 per l'autobus、per salutarti。"
+        },
+        {
+          "id": "ph-035",
+          "it": "Appena in tempo",
+          "zh": "刚好赶上；差点来不及",
+          "level": "B1",
+          "register": "日常/通用",
+          "exampleIt": "Siamo arrivati appena in tempo: il film stava per cominciare.",
+          "exampleZh": "我们刚好赶上，电影正要开始。",
+          "note": "这里的 appena 强调余量很小。加 per 可说明刚好来得及做什么，如 per vedere l'inizio。"
+        },
+        {
+          "id": "ph-036",
+          "it": "Fra poco",
+          "zh": "一会儿后；很快",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Fra poco esco, vuoi che passi a prenderti?",
+          "exampleZh": "我一会儿就出门，要我顺路去接你吗？",
+          "note": "fra poco 和 tra poco 都通用，指从当前时点往后的一小段时间。"
+        },
+        {
+          "id": "ph-037",
+          "it": "Da poco",
+          "zh": "刚刚；没多久",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Abito qui da poco e non conosco ancora il quartiere.",
+          "exampleZh": "我刚搬到这儿不久，对这个街区还不熟。",
+          "note": "da poco 从过去往现在看。配现在时可指持续时间还短，配复合过去时可指事情刚发生。"
+        },
+        {
+          "id": "ph-038",
+          "it": "Tra un po'",
+          "zh": "再过一会儿",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Ti richiamo tra un po', sono ancora in riunione.",
+          "exampleZh": "我过一会儿给你回电话，我还在开会。",
+          "note": "po' 是 poco 的截短形式，用撇号。要给出明确时长，可以说 tra dieci minuti。"
+        },
+        {
+          "id": "ph-039",
+          "it": "Per ora",
+          "zh": "目前；暂时",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Per ora restiamo qui, poi vediamo se smette di piovere.",
+          "exampleZh": "我们暂时待在这儿，再看看雨会不会停。",
+          "note": "表示暂时的安排或状态，暗示以后可能改变。finora 更侧重截至现在的情况。"
+        },
+        {
+          "id": "ph-040",
+          "it": "Finora",
+          "zh": "到目前为止；迄今",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Ho scritto a tre proprietari, ma finora non mi ha risposto nessuno.",
+          "exampleZh": "我给三位房东发了消息，但到现在还没人回复。",
+          "note": "finora 连写，常用来回顾截至现在的结果，可与 passato prossimo 连用。"
+        },
+        {
+          "id": "ph-041",
+          "it": "D'ora in poi",
+          "zh": "从今以后",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "D'ora in poi salviamo anche una copia sul computer.",
+          "exampleZh": "以后我们在电脑上也存一份。",
+          "note": "以说话的当下为起点。叙述过去某个时点往后时，常用 da allora in poi。"
+        },
+        {
+          "id": "ph-042",
+          "it": "Di solito",
+          "zh": "通常；一般来说",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Di solito faccio la spesa il sabato mattina.",
+          "exampleZh": "我通常周六上午买菜。",
+          "note": "描述习惯时常配现在时。il sabato 表示每逢周六，一次特定的周六可直接说 sabato。"
+        },
+        {
+          "id": "ph-043",
+          "it": "Ogni tanto",
+          "zh": "偶尔；时不时",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Ogni tanto vado al lavoro a piedi, se non piove.",
+          "exampleZh": "偶尔我会走路上班，只要不下雨。",
+          "note": "表示没有固定周期的低频行为。ogni due giorni 则给出明确的间隔。"
+        },
+        {
+          "id": "ph-044",
+          "it": "Più tardi",
+          "zh": "晚些时候；等会儿",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Adesso guido, ci sentiamo più tardi.",
+          "exampleZh": "我现在在开车，晚点联系。",
+          "note": "可指当天的稍晚时候，语境也能决定具体是哪一段时间。告别时常说 A più tardi!"
+        },
+        {
+          "id": "ph-045",
+          "it": "Prima o poi",
+          "zh": "迟早；总有一天",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Prima o poi dobbiamo sistemare la cantina.",
+          "exampleZh": "我们迟早得把地下储藏室收拾一下。",
+          "note": "表示预期会发生或终究得做，具体时间未定。想表达「越快越好」可用 il prima possibile。"
+        },
+        {
+          "id": "ph-046",
+          "it": "All'improvviso",
+          "zh": "突然；冷不防",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Stavamo cenando quando all'improvviso è saltata la corrente.",
+          "exampleZh": "我们正在吃晚饭，突然停电了。",
+          "note": "固定形式写作 all'improvviso。例句用未完成过去时铺垫背景，再用复合过去时交代突发事件。"
+        },
+        {
+          "id": "ph-047",
+          "it": "All'ultimo minuto",
+          "zh": "在最后一刻；临到头",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Ha disdetto all'ultimo minuto, quando eravamo già al ristorante.",
+          "exampleZh": "他到最后一刻才取消，那时我们都已经到餐厅了。",
+          "note": "常强调决定太晚而影响安排。这里的 minuto 通常无需按六十秒理解。"
+        },
+        {
+          "id": "ph-048",
+          "it": "Da un momento all'altro",
+          "zh": "随时都可能；说不准马上就……",
+          "level": "B1",
+          "register": "日常/通用",
+          "exampleIt": "Tieni il telefono acceso, il corriere può chiamare da un momento all'altro.",
+          "exampleZh": "手机别关，快递员随时可能打来。",
+          "note": "强调随时可能发生，常与 potere 搭配。结构里 da 和 a 都要保留。"
+        },
+        {
+          "id": "ph-049",
+          "it": "In giornata",
+          "zh": "当天内；今天晚些时候",
+          "level": "B1",
+          "register": "日常/通用",
+          "exampleIt": "Le mando il preventivo in giornata.",
+          "exampleZh": "我今天晚些时候把报价单发给您。",
+          "note": "当前对话里通常指今天之内。叙述过去的安排时，也可指所谈的那天之内。"
+        },
+        {
+          "id": "ph-050",
+          "it": "Entro domani",
+          "zh": "最迟明天；明天之内",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Mi confermi entro domani se vieni a cena?",
+          "exampleZh": "你最迟明天告诉我来不来吃晚饭，好吗？",
+          "note": "entro 指截止上限。要明确要求在明天到来之前办完，可说 entro oggi 或 prima di domani。"
+        },
+        {
+          "id": "ph-051",
+          "it": "Il prima possibile",
+          "zh": "尽快；越快越好",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Mandami l'indirizzo il prima possibile: sto per uscire.",
+          "exampleZh": "尽快把地址发给我吧，我正要出门。",
+          "note": "也常听见 al più presto。这里的 prima 与 possibile 构成固定表达，重心在于尽早完成。"
+        },
+        {
+          "id": "ph-052",
+          "it": "Quando hai un attimo",
+          "zh": "你一有空时；等你腾出一点时间",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Quando hai un attimo, mi aiuti a spostare il tavolo?",
+          "exampleZh": "你有空的时候，能帮我挪一下桌子吗？",
+          "note": "un attimo 在这里是「一小会儿空当」。放在请求前，表示可以等对方忙完手头的事。"
+        },
+        {
+          "id": "ph-053",
+          "it": "Nel frattempo",
+          "zh": "在这期间；与此同时",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "Il forno deve ancora scaldarsi. Nel frattempo preparo l'insalata.",
+          "exampleZh": "烤箱还在预热。我趁这会儿准备沙拉。",
+          "note": "以另一件事占用的时间为参照，常用来安排等待期间能做的事。"
+        },
+        {
+          "id": "ph-054",
+          "it": "A un certo punto",
+          "zh": "到了某个时候；后来有一刻",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "A un certo punto ci siamo accorti che stavamo andando nella direzione sbagliata.",
+          "exampleZh": "走着走着，我们才发现走错了方向。",
+          "note": "叙事时先交代事情在怎样进行，再用它引出那段过程中某个时刻发生的事。"
+        },
+        {
+          "id": "ph-055",
+          "it": "A partire da",
+          "zh": "从……开始；自……起",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "A partire da lunedì la biblioteca chiude alle sei.",
+          "exampleZh": "从周一开始，图书馆六点关门。",
+          "note": "接日期、月份或起始时刻。标营业安排时也可直接用 Da lunedì，语气更简练。"
+        },
+        {
+          "id": "ph-056",
+          "it": "Fino a",
+          "zh": "直到……；到……为止",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Il supermercato è aperto fino alle otto.",
+          "exampleZh": "超市开到八点。",
+          "note": "a 遇到定冠词要缩合，如 fino alle otto。谈一次特定的周一可以说 fino a lunedì。"
+        },
+        {
+          "id": "ph-057",
+          "it": "Prendere un appuntamento",
+          "zh": "预约；约时间",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Buongiorno, vorrei prendere un appuntamento per una visita.",
+          "exampleZh": "您好，我想预约一次就诊。",
+          "note": "用 con 指约见对象，如 con il medico。用 per 指事项或预约时间，如 per una visita、per martedì。"
+        },
+        {
+          "id": "ph-058",
+          "it": "Rimandare a",
+          "zh": "把……推迟到……",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Possiamo rimandare la riunione a venerdì?",
+          "exampleZh": "我们可以把会议改到周五吗？",
+          "note": "新时间前用 a。若说推迟了多久，则可用 di，如 rimandare di una settimana。"
+        },
+        {
+          "id": "ph-059",
+          "it": "Fare in tempo",
+          "zh": "赶得及；来得及做",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Facciamo in tempo a prendere il treno se usciamo adesso?",
+          "exampleZh": "如果我们现在出门，来得及赶上火车吗？",
+          "note": "说「来得及做」常用 fare in tempo a 加不定式。陈述已有结果时也可用 arrivare in tempo。"
+        },
+        {
+          "id": "ph-060",
+          "it": "Avere un impegno",
+          "zh": "另有安排；有事",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Stasera ho già un impegno. Ti va di vederci domani?",
+          "exampleZh": "我今晚已经有安排了。你想明天见吗？",
+          "note": "impegno 指已有的约定或要处理的事。拒绝邀约时，这句可以礼貌地保留细节。"
+        }
+      ]
+    },
+    {
+      "id": "verb_prepositions",
+      "title": "高频「动词 + 介词」黄金搭配",
+      "level": "A1-B1",
+      "phrases": [
+        {
+          "id": "ph-061",
+          "it": "Pensare a",
+          "zh": "想到；惦记；考虑某事",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "In questi giorni penso spesso alle vacanze.",
+          "exampleZh": "这几天我经常想到假期。",
+          "note": "用 a 引出想到的对象。询问对某事的看法时常用 di，如 Che ne pensi di questo posto?"
+        },
+        {
+          "id": "ph-062",
+          "it": "Riuscire a",
+          "zh": "能做到；设法成功做到",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Alla fine sei riuscita ad aprire il file?",
+          "exampleZh": "你最后打开那个文件了吗？",
+          "note": "接动作用 a 加不定式。复合过去时用 essere，分词随主语变化，如 sono riuscito、sono riuscita。"
+        },
+        {
+          "id": "ph-063",
+          "it": "Smettere di",
+          "zh": "停止做；不再做",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Ha smesso di piovere, possiamo uscire.",
+          "exampleZh": "雨停了，我们可以出门了。",
+          "note": "接不定式用 di。用 con 接要停止的行为也常见，如 Smettila con questi scherzi!"
+        },
+        {
+          "id": "ph-064",
+          "it": "Cercare di",
+          "zh": "试着；尽量做",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Cerco di arrivare prima delle sette, però non te lo prometto.",
+          "exampleZh": "我尽量七点前到，但不能保证。",
+          "note": "cercare di 加动作表示努力尝试。直接接名词通常表示寻找，如 cerco le chiavi。"
+        },
+        {
+          "id": "ph-065",
+          "it": "Fidarsi di",
+          "zh": "信任；相信……靠得住",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Mi fido di lei, le lascio volentieri le chiavi di casa.",
+          "exampleZh": "我信得过她，放心把家门钥匙交给她。",
+          "note": "记住反身代词和 di，如 mi fido di te。说「把某事托付给某人」时可用 affidare qualcosa a qualcuno。"
+        },
+        {
+          "id": "ph-066",
+          "it": "Dipendere da",
+          "zh": "取决于；由……决定",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "L'orario di arrivo dipende dal traffico.",
+          "exampleZh": "到达时间取决于路况。",
+          "note": "da 引出决定因素，遇到冠词要缩合，如 dal traffico、dalla disponibilità。"
+        },
+        {
+          "id": "ph-067",
+          "it": "Cominciare a",
+          "zh": "开始做",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Comincio a preparare la cena. Apparecchi tu?",
+          "exampleZh": "我开始做晚饭了。你来摆餐具好吗？",
+          "note": "接动作要用 a。接任务名词可直接说 comincio il lavoro。"
+        },
+        {
+          "id": "ph-068",
+          "it": "Continuare a",
+          "zh": "继续做；一直做",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Il cane del vicino continua ad abbaiare.",
+          "exampleZh": "邻居家的狗一直在叫。",
+          "note": "动词前用 a，如 continuare a parlare。continua a 加动作也可表示反复发生，具体次数由语境决定。"
+        },
+        {
+          "id": "ph-069",
+          "it": "Imparare a",
+          "zh": "学会做；学习怎么做",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Mia figlia sta imparando ad andare in bicicletta.",
+          "exampleZh": "我女儿正在学骑自行车。",
+          "note": "接技能动作要用 a 加不定式。直接接所学内容，如 imparare l'italiano，则无需介词。"
+        },
+        {
+          "id": "ph-070",
+          "it": "Provare a",
+          "zh": "试着做；试试看",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Prova a spegnere e riaccendere il telefono.",
+          "exampleZh": "试着把手机关掉再开机。",
+          "note": "常用来建议试一种办法。试穿衣服可直接说 provare una giacca，无需 a。"
+        },
+        {
+          "id": "ph-071",
+          "it": "Aiutare a",
+          "zh": "帮忙做；帮助……做",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Mi aiuti a portare su la spesa?",
+          "exampleZh": "你能帮我把买的东西拿上楼吗？",
+          "note": "被帮的人是直接宾语，如 aiuto Luca a cucinare。a 引出帮忙完成的动作。"
+        },
+        {
+          "id": "ph-072",
+          "it": "Invitare a",
+          "zh": "邀请……做；请……做",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Giulia ci ha invitati a prendere un caffè dopo il lavoro.",
+          "exampleZh": "朱莉娅约我们下班后喝杯咖啡。",
+          "note": "人直接跟在 invitare 后，活动可用 a 引出，如 invitare Marta a cena 或 a cenare。"
+        },
+        {
+          "id": "ph-073",
+          "it": "Abituarsi a",
+          "zh": "习惯于；逐渐适应",
+          "level": "B1",
+          "register": "日常/通用",
+          "exampleIt": "Non mi sono ancora abituata a cenare così tardi.",
+          "exampleZh": "我还没习惯这么晚吃晚饭。",
+          "note": "a 后可以是动作或事物，如 abituarsi a cenare tardi、al rumore。复合过去时用 essere。"
+        },
+        {
+          "id": "ph-074",
+          "it": "Rinunciare a",
+          "zh": "放弃；舍弃",
+          "level": "B1",
+          "register": "日常/通用",
+          "exampleIt": "Ho rinunciato al viaggio perché costava troppo.",
+          "exampleZh": "我放弃了这趟旅行，因为费用太高。",
+          "note": "a 后可用名词或不定式，如 rinunciare al viaggio、a partire。"
+        },
+        {
+          "id": "ph-075",
+          "it": "Partecipare a",
+          "zh": "参加；参与",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Domani partecipo a una riunione online.",
+          "exampleZh": "我明天要参加一个线上会议。",
+          "note": "用 a 引出活动。和带定冠词的名词搭配时，如 partecipare alla riunione，注意缩合。"
+        },
+        {
+          "id": "ph-076",
+          "it": "Decidere di",
+          "zh": "决定做",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Abbiamo deciso di prendere il treno invece di guidare.",
+          "exampleZh": "我们决定坐火车，不开车了。",
+          "note": "自己决定自己做时，用 decidere di 加不定式。decidere tra A e B 则明确表示二选一。"
+        },
+        {
+          "id": "ph-077",
+          "it": "Finire di",
+          "zh": "做完；结束正在做的事",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Finisco di lavare i piatti e arrivo.",
+          "exampleZh": "我把碗洗完就来。",
+          "note": "finire di 加动作强调做完。finire per 加动作可引出最终结果，如 Ho finito per comprare tutto。"
+        },
+        {
+          "id": "ph-078",
+          "it": "Dimenticarsi di",
+          "zh": "忘了；忘记做",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Mi sono dimenticato di mettere la sveglia.",
+          "exampleZh": "我忘记设闹钟了。",
+          "note": "反身式用 mi sono dimenticato。也可用非反身式 ho dimenticato di，助动词随结构改变。"
+        },
+        {
+          "id": "ph-079",
+          "it": "Ricordarsi di",
+          "zh": "记得；别忘了做",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Ricordati di chiudere la porta a chiave quando esci.",
+          "exampleZh": "出门记得锁门。",
+          "note": "对熟人发提醒，ricorda 与 ti 连写成 ricordati。记得一件事可说 mi ricordo di quel giorno。"
+        },
+        {
+          "id": "ph-080",
+          "it": "Promettere di",
+          "zh": "答应做；承诺做",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Mi ha promesso di chiamarmi appena arriva.",
+          "exampleZh": "他答应一到就给我打电话。",
+          "note": "di 后动作由作出承诺的人完成。承诺的对象用 a 引出，如 Ha promesso a Luca di chiamarlo。"
+        },
+        {
+          "id": "ph-081",
+          "it": "Sperare di",
+          "zh": "希望自己能做……",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Spero di finire in tempo per la cena.",
+          "exampleZh": "我希望能及时做完，赶上晚饭。",
+          "note": "主语相同时常用 di 加不定式。希望另一人做某事时，用 che 加虚拟式，如 Spero che tu venga。"
+        },
+        {
+          "id": "ph-082",
+          "it": "Accorgersi di",
+          "zh": "察觉到；意识到",
+          "level": "B1",
+          "register": "日常/通用",
+          "exampleIt": "Mi sono accorta di aver lasciato le chiavi in ufficio.",
+          "exampleZh": "我发现自己把钥匙落在办公室了。",
+          "note": "di aver lasciato 表明遗落发生在察觉之前。也可用 accorgersi che 接带人称变位的从句。"
+        },
+        {
+          "id": "ph-083",
+          "it": "Occuparsi di",
+          "zh": "负责；处理；照料",
+          "level": "B1",
+          "register": "日常/通用",
+          "exampleIt": "Tu prepara i documenti, io mi occupo della prenotazione.",
+          "exampleZh": "你准备文件，预约我来办。",
+          "note": "事物由 di 引出，如 della prenotazione。托对方处理时，也常说 Te ne occupi tu?，其中 ne 承接已知事项。"
+        },
+        {
+          "id": "ph-084",
+          "it": "Parlare di",
+          "zh": "谈论；说到",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Ieri abbiamo parlato del trasloco.",
+          "exampleZh": "我们昨天聊了搬家的事。",
+          "note": "话题用 di，人用 con。两者可同句出现，如 Ho parlato con Giulia del trasloco。"
+        },
+        {
+          "id": "ph-085",
+          "it": "Chiedere a",
+          "zh": "向……询问；向……请求",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Ho chiesto al vicino se poteva ritirare il pacco per me.",
+          "exampleZh": "我问了邻居能不能替我收包裹。",
+          "note": "被询问的人用 a。动作用 chiedere a qualcuno di fare qualcosa，如 Gli ho chiesto di aspettare。"
+        },
+        {
+          "id": "ph-086",
+          "it": "Servire a",
+          "zh": "用来做；有助于",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Questo tasto serve a mettere in pausa il video.",
+          "exampleZh": "这个按钮是用来暂停视频的。",
+          "note": "serve a 引出用途。说「我需要某物」常用 mi serve 加单数名词，复数用 mi servono。"
+        },
+        {
+          "id": "ph-087",
+          "it": "Contare su",
+          "zh": "指望；依靠",
+          "level": "B1",
+          "register": "日常/通用",
+          "exampleIt": "Se hai bisogno di un passaggio, puoi contare su di me.",
+          "exampleZh": "如果需要搭车，可以找我帮忙。",
+          "note": "名词用 su，如 contare sui colleghi。接人称代词常说 su di me、su di te。"
+        },
+        {
+          "id": "ph-088",
+          "it": "Scusarsi per",
+          "zh": "为……道歉",
+          "level": "A2",
+          "register": "正式/礼貌",
+          "exampleIt": "Mi scuso per il ritardo. Il treno si è fermato a metà strada.",
+          "exampleZh": "抱歉我来晚了。火车半路停了。",
+          "note": "per 引出道歉的原因，用 con 指对谁道歉。熟人间简单说 Scusa per il ritardo 也自然。"
+        },
+        {
+          "id": "ph-089",
+          "it": "Avere bisogno di",
+          "zh": "需要……",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Hai bisogno di una borsa per portare tutto?",
+          "exampleZh": "你需要个袋子把东西都装走吗？",
+          "note": "di 后可接名词或不定式，如 avere bisogno di aiuto、di riposare。"
+        },
+        {
+          "id": "ph-090",
+          "it": "Avere voglia di",
+          "zh": "想……；有兴致……",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Hai voglia di fare due passi dopo cena?",
+          "exampleZh": "晚饭后想出去走走吗？",
+          "note": "表示当下的意愿或兴致。di 后也可接名词，如 Ho voglia di gelato。"
+        }
+      ]
+    },
+    {
+      "id": "pronominal_chunks",
+      "title": "高频代词动词与小词 ci/ne 整块",
+      "level": "A1-B1",
+      "phrases": [
+        {
+          "id": "ph-091",
+          "it": "Farcela",
+          "zh": "做得到；撑得住；赶得上",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Ce la fai ad arrivare entro le otto? — Sì, sono già in metro.",
+          "exampleZh": "你八点前能赶到吗？——可以，我已经上地铁了。",
+          "note": "现在时有 ce la faccio，完成时有 ce l'ho fatta。接动作常用 a，如 Ce la faccio a finire。"
+        },
+        {
+          "id": "ph-092",
+          "it": "Andarsene",
+          "zh": "离开；走掉",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Me ne vado, domani mi devo alzare presto.",
+          "exampleZh": "我先走了，明天得早起。",
+          "note": "变位时把两部分一起记，如 me ne vado、te ne vai、se ne va。过去时可说 me ne sono andata。"
+        },
+        {
+          "id": "ph-093",
+          "it": "Non ne posso più!",
+          "zh": "我再也受不了了！",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Quelli di sopra fanno rumore tutte le sere. Non ne posso più!",
+          "exampleZh": "楼上的人每天晚上都吵。我受不了了！",
+          "note": "ne 可以承接让人厌烦的处境。也能说 Non ne posso più di questo rumore，把原因再明确说出来。"
+        },
+        {
+          "id": "ph-094",
+          "it": "Ci vuole",
+          "zh": "需要；得花……",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Per arrivare in centro ci vuole mezz'ora.",
+          "exampleZh": "到市中心要半小时。",
+          "note": "用 volerci 表示需要的时间或条件。需求是复数时用 ci vogliono，如 Ci vogliono due ore。"
+        },
+        {
+          "id": "ph-095",
+          "it": "Metterci",
+          "zh": "花费时间；要用多久",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Quanto ci metti ad arrivare in stazione? — Un quarto d'ora.",
+          "exampleZh": "你到火车站要多久？——一刻钟。",
+          "note": "以做事的人或交通工具作主语，如 ci metto、il treno ci mette。完成时可说 ci ho messo venti minuti。"
+        },
+        {
+          "id": "ph-096",
+          "it": "Tenerci",
+          "zh": "在乎；很看重",
+          "level": "B1",
+          "register": "日常/通用",
+          "exampleIt": "Spero che tu venga alla festa. Ci tengo davvero.",
+          "exampleZh": "我希望你来参加聚会。这对我真的很重要。",
+          "note": "说出在乎的对象可用 tenerci a，如 Ci tengo alla nostra amicizia。ci 在这些用法里通常保留。"
+        },
+        {
+          "id": "ph-097",
+          "it": "Cavarsela",
+          "zh": "应付得来；过得去",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Come te la cavi con l'italiano? — Me la cavo, ma al telefono faccio ancora fatica.",
+          "exampleZh": "你的意大利语怎么样？——还应付得来，但讲电话还是有点吃力。",
+          "note": "谈能力时常配 con，如 cavarsela con l'italiano。分人称用 me la cavo、te la cavi、se la cava。"
+        },
+        {
+          "id": "ph-098",
+          "it": "Prendersela",
+          "zh": "生气；往心里去",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Non te la prendere, era solo una battuta.",
+          "exampleZh": "别往心里去，只是开个玩笑。",
+          "note": "对熟人说的否定祈使式还可说 Non prendertela。要说明对谁发火，可接 con qualcuno。"
+        },
+        {
+          "id": "ph-099",
+          "it": "Avercela con",
+          "zh": "对……不满；生……的气",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Ce l'hai con me perché non ti ho chiamato?",
+          "exampleZh": "你是因为我没给你打电话才生我的气吗？",
+          "note": "记作 ce l'ho con te、ce l'hai con me。这里的 ce l'ho 加上 con 某人才表达对那个人不满。"
+        },
+        {
+          "id": "ph-100",
+          "it": "Sentirsela",
+          "zh": "有把握；觉得自己能应付",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Te la senti di guidare stanotte? Se sei stanca, guido io.",
+          "exampleZh": "你觉得今晚还能开车吗？你要是累了就我来开。",
+          "note": "常用 sentirsela di 加不定式询问是否有体力、信心或心理准备。婉拒可说 Non me la sento。"
+        },
+        {
+          "id": "ph-101",
+          "it": "Starci",
+          "zh": "赞成；愿意参加",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Facciamo a metà con la benzina? — Sì, ci sto.",
+          "exampleZh": "油钱一人一半？——行，我同意。",
+          "note": "ci sto 可以直接接受提议。starci 也可指放得下，如 Nel bagagliaio ci stanno due valigie。"
+        },
+        {
+          "id": "ph-102",
+          "it": "Entrarci",
+          "zh": "与……有关；有关系",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Che c'entra il prezzo? Stavamo parlando del colore.",
+          "exampleZh": "这和价格有什么关系？我们刚才说的是颜色。",
+          "note": "表示「有关系」时，常见变位是 c'entra、non c'entrano。写作 c'entra，与表示「对准目标」的 centra 区分开。"
+        },
+        {
+          "id": "ph-103",
+          "it": "Pensarci",
+          "zh": "考虑一下；负责处理",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Vuoi rinnovare l'abbonamento? — Ci penso e ti faccio sapere.",
+          "exampleZh": "你要续订吗？——我考虑一下，再告诉你。",
+          "note": "ci 可承接已经说过的事项。加上 io 时，Ci penso io 常表示「这件事我来处理」。"
+        },
+        {
+          "id": "ph-104",
+          "it": "Ripensarci",
+          "zh": "重新考虑；改变主意",
+          "level": "B1",
+          "register": "日常/通用",
+          "exampleIt": "Avevo detto di no, ma ci ho ripensato e vengo anch'io.",
+          "exampleZh": "我本来说不去，但我改主意了，我也去。",
+          "note": "这里的 ci ho ripensato 说明改了主意。上下文没有新决定时，也可以只表示重新想了一遍。"
+        },
+        {
+          "id": "ph-105",
+          "it": "Contarci",
+          "zh": "指望得上；相信这事会成",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Domani ti do una mano con il trasloco. — Grazie, ci conto!",
+          "exampleZh": "明天我来帮你搬家。——谢谢，那我可就指望你了！",
+          "note": "ci 承接 contare su 所指的人或事。对方答应帮忙后说 Ci conto，有「我就按你答应的来安排」的语气。"
+        },
+        {
+          "id": "ph-106",
+          "it": "Cascarci",
+          "zh": "上当；信以为真",
+          "level": "B1",
+          "register": "口语/随意",
+          "exampleIt": "Mi ha scritto che avevo vinto un telefono, ma non ci sono cascato.",
+          "exampleZh": "有人发消息说我中了部手机，但我没上当。",
+          "note": "ci 可承接骗局、恶作剧或假消息。复合过去时用 essere，如 ci sono cascata。"
+        },
+        {
+          "id": "ph-107",
+          "it": "Rimetterci",
+          "zh": "吃亏；赔进去",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Se vendo la bici a quel prezzo, ci rimetto cinquanta euro.",
+          "exampleZh": "按那个价卖车，我要亏五十欧元。",
+          "note": "可在后面直接说亏多少。复合过去时用 avere，如 Ci ho rimesso cinquanta euro。"
+        },
+        {
+          "id": "ph-108",
+          "it": "Vederci",
+          "zh": "看得见；有看物的能力",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Senza occhiali non ci vedo bene da lontano.",
+          "exampleZh": "不戴眼镜我看不清远处。",
+          "note": "这里的 ci 一般为固定用法。Ci vediamo domani 中的 ci 则是相互代词，意思是「我们明天见」。"
+        },
+        {
+          "id": "ph-109",
+          "it": "Sentirci",
+          "zh": "听得见；有听觉",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Da quest'orecchio non ci sento bene.",
+          "exampleZh": "我这只耳朵听不太清。",
+          "note": "ci sento 侧重听觉。电话中说「我听不见你」常用 Non ti sento，ti 明确指对方。"
+        },
+        {
+          "id": "ph-110",
+          "it": "Esserci",
+          "zh": "有；在场；到场",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "C'è un posto libero vicino alla finestra?",
+          "exampleZh": "窗边有空位吗？",
+          "note": "陈述有某物时，单数用 c'è，复数用 ci sono。说某人是否在场也可用，如 Marta oggi non c'è。"
+        },
+        {
+          "id": "ph-111",
+          "it": "Ce n'è ancora?",
+          "zh": "还有吗？",
+          "level": "A1",
+          "register": "口语/高频",
+          "exampleIt": "Questa torta è buonissima. Ce n'è ancora?",
+          "exampleZh": "这蛋糕太好吃了。还有吗？",
+          "note": "ne 承接前面已知的东西，这里指蛋糕。复数可说 Ce ne sono ancora?，如询问还有没有座位。"
+        },
+        {
+          "id": "ph-112",
+          "it": "Ce l'ho.",
+          "zh": "我有这个／我带着呢",
+          "level": "A1",
+          "register": "口语/高频",
+          "exampleIt": "Hai con te il biglietto? — Sì, ce l'ho sul telefono.",
+          "exampleZh": "你带票了吗？——带了，在我手机上。",
+          "note": "l' 可指单数阴性或阳性物品。复数保留完整代词，如 Ce li ho、Ce le ho。"
+        },
+        {
+          "id": "ph-113",
+          "it": "Ne prendo due.",
+          "zh": "我要两个／我拿两个",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Quanti panini vuole? — Ne prendo due, grazie.",
+          "exampleZh": "您要几个三明治？——我买两个，谢谢。",
+          "note": "报数量时 ne 承接前面说过的东西。数量可直接替换为 uno、tre、mezzo chilo 等。"
+        },
+        {
+          "id": "ph-114",
+          "it": "Non se ne parla!",
+          "zh": "免谈！／绝对不行！",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Posso andare a dormire all'una? — Non se ne parla, domani hai scuola.",
+          "exampleZh": "我能凌晨一点再睡吗？——免谈，你明天还要上学。",
+          "note": "作为答复是强硬拒绝。Di questo non se ne parla mai 这样的叙述句则可以只表示「从来不谈这事」。"
+        },
+        {
+          "id": "ph-115",
+          "it": "Che ne dici?",
+          "zh": "你觉得怎么样？／你看行吗？",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Facciamo un salto al mercato prima di pranzo, che ne dici?",
+          "exampleZh": "午饭前顺路逛一下市场，你看怎么样？",
+          "note": "ne 接起刚提出的主意。也可用 Che ne dici di andare al mercato? 直接引出提议。"
+        },
+        {
+          "id": "ph-116",
+          "it": "Ne vale la pena.",
+          "zh": "值得；值得花工夫",
+          "level": "B1",
+          "register": "日常/通用",
+          "exampleIt": "La salita è faticosa, ma quando arrivi in cima capisci che ne vale la pena.",
+          "exampleZh": "上坡挺累，但到了顶上你就知道这一趟值了。",
+          "note": "ne 指语境中已提到的行动或付出。也可展开成 Vale la pena di fare tutta questa strada。"
+        },
+        {
+          "id": "ph-117",
+          "it": "Venirne fuori",
+          "zh": "走出困境；把难题解决掉",
+          "level": "B1",
+          "register": "日常/通用",
+          "exampleIt": "Con tutte queste scadenze mi sento perso. Come ne vengo fuori?",
+          "exampleZh": "有这么多截止日期，我都乱了。怎么才能把事情理顺？",
+          "note": "ne 可承接麻烦处境，如 da questa situazione。直陈式现在时可说 ne vengo fuori、ne vieni fuori。"
+        },
+        {
+          "id": "ph-118",
+          "it": "Intendersene",
+          "zh": "懂行；对……很在行",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Te ne intendi di computer? Il mio si spegne da solo.",
+          "exampleZh": "你懂电脑吗？我的电脑会自己关机。",
+          "note": "完整结构可用 intendersene di qualcosa。变位时如 me ne intendo、te ne intendi、se ne intende。"
+        },
+        {
+          "id": "ph-119",
+          "it": "Smetterla",
+          "zh": "别再……；停止让人烦的行为",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Smettila di mandarmi messaggi, sto guidando!",
+          "exampleZh": "别再给我发消息了，我在开车！",
+          "note": "la 在这里属于固定用法。祈使式 Smettila! 带责备意味，语气比请求 Ti dispiace smettere? 更硬。"
+        },
+        {
+          "id": "ph-120",
+          "it": "Fregarsene",
+          "zh": "毫不在乎；压根不管",
+          "level": "B1",
+          "register": "口语/粗率",
+          "exampleIt": "Gli abbiamo detto che il rumore ci disturba, ma se ne frega.",
+          "exampleZh": "我们跟他说噪音影响到我们了，可他压根不管。",
+          "note": "语气粗率，适合辨听或熟人间使用。要中性地说自己不在意，可用 Non mi importa。"
+        }
+      ]
+    },
+    {
+      "id": "living_and_services",
+      "title": "生活办事、点单与社交礼貌短语",
+      "level": "A1-B1",
+      "phrases": [
+        {
+          "id": "ph-121",
+          "it": "A posto",
+          "zh": "妥当；搞定；就这些",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Le serve altro? — No, grazie, sono a posto così.",
+          "exampleZh": "您还需要别的吗？——不用了，谢谢，就这些。",
+          "note": "表示「妥当」的 a posto 分开写。询问近况也常说 Tutto a posto?，在柜台上则可用来表示无需再添。"
+        },
+        {
+          "id": "ph-122",
+          "it": "Per caso",
+          "zh": "碰巧；请问是不是……",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Ha per caso una penna da prestarmi?",
+          "exampleZh": "请问您有笔能借我一下吗？",
+          "note": "放在问句里可以让请求更委婉。放进陈述句常表示偶然，如 L'ho incontrata per caso。"
+        },
+        {
+          "id": "ph-123",
+          "it": "Mi raccomando!",
+          "zh": "务必记得！／我可叮嘱你了！",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Quando arrivi, mandami un messaggio, mi raccomando!",
+          "exampleZh": "你到了记得给我发条消息啊！",
+          "note": "可置于提醒前或后，增强叮嘱的分量。和陌生人说时容易显得过于亲近或带训诫口气。"
+        },
+        {
+          "id": "ph-124",
+          "it": "Farsi sentire",
+          "zh": "主动联系；给个消息",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Quando hai un po' di tempo, fatti sentire!",
+          "exampleZh": "你有空的时候联系我啊！",
+          "note": "临别说 Fatti sentire! 是希望对方保持联络。熟人之间也常用 Non ti fai mai sentire! 抱怨对方很少联系。"
+        },
+        {
+          "id": "ph-125",
+          "it": "Dare una mano",
+          "zh": "帮个忙；搭把手",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Mi dai una mano a montare questo scaffale?",
+          "exampleZh": "你能搭把手，帮我装一下这个架子吗？",
+          "note": "受帮助的人用 a 或代词，如 dare una mano a Marta、mi dai una mano。动作可接 a 加不定式。"
+        },
+        {
+          "id": "ph-126",
+          "it": "Avere fretta",
+          "zh": "着急；赶时间",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Hai fretta o ci fermiamo per un caffè?",
+          "exampleZh": "你赶时间吗？还是我们停下来喝杯咖啡？",
+          "note": "fretta 在这一结构中通常不带冠词。Di fretta 则描述匆忙的状态，如 Sono uscito di fretta。"
+        },
+        {
+          "id": "ph-127",
+          "it": "Fare la spesa",
+          "zh": "买菜；采购日常用品",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Passo al supermercato a fare la spesa prima di tornare a casa.",
+          "exampleZh": "我回家前先去趟超市买点东西。",
+          "note": "一般指补充食品和日用品。逛街买衣服等更常用 fare shopping 或 fare acquisti。"
+        },
+        {
+          "id": "ph-128",
+          "it": "Fare un salto",
+          "zh": "顺路去一趟；快速去一下",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Faccio un salto in farmacia e torno subito.",
+          "exampleZh": "我去趟药店，马上回来。",
+          "note": "强调短暂去某地。地点介词随地点变，如 in farmacia、al supermercato、da Luca。"
+        },
+        {
+          "id": "ph-129",
+          "it": "Fare un giro",
+          "zh": "逛一逛；转一圈",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Ti va di fare un giro in centro dopo pranzo?",
+          "exampleZh": "午饭后想去市中心逛逛吗？",
+          "note": "常指在某处随便走走，也可搭交通方式，如 fare un giro in bici。fare un salto 则侧重短暂到访。"
+        },
+        {
+          "id": "ph-130",
+          "it": "Fare la fila",
+          "zh": "排队",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Bisogna fare la fila anche per ritirare un pacco?",
+          "exampleZh": "取包裹也要排队吗？",
+          "note": "fare la fila 指参加排队，essere in fila 指已经排在队伍里。也常听见 fare la coda。"
+        },
+        {
+          "id": "ph-131",
+          "it": "Prendere un caffè",
+          "zh": "喝杯咖啡；去喝咖啡",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Prendiamo un caffè prima di tornare in ufficio?",
+          "exampleZh": "回办公室前喝杯咖啡吧？",
+          "note": "prendere 在点单和约人吃喝时很常用。意式咖啡馆里只点 un caffè，通常指一份浓缩咖啡。"
+        },
+        {
+          "id": "ph-132",
+          "it": "Da portare via",
+          "zh": "打包带走；外带",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Una pizza margherita da portare via, per favore.",
+          "exampleZh": "我要一份玛格丽特披萨，打包带走，谢谢。",
+          "note": "可以直接放在餐品后作补充说明。店员问 Qui o da portare via? 是问堂食还是外带。"
+        },
+        {
+          "id": "ph-133",
+          "it": "Per me",
+          "zh": "我点……；我要……",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Per me un cappuccino e un cornetto, grazie.",
+          "exampleZh": "我来一杯卡布奇诺和一个甜角面包，谢谢。",
+          "note": "多人一起点单时，用 per me 引出自己那份。需要确定口味时可补充 cornetto alla crema 等。"
+        },
+        {
+          "id": "ph-134",
+          "it": "Il conto, per favore.",
+          "zh": "请结账。",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Scusi, il conto, per favore. Possiamo pagare qui?",
+          "exampleZh": "不好意思，请结账。我们可以在这里付吗？",
+          "note": "il conto 是餐饮账单。已经付款后想要收据，可问 Scusi, mi fa lo scontrino?"
+        },
+        {
+          "id": "ph-135",
+          "it": "Pagare con la carta",
+          "zh": "刷卡；用银行卡付",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Posso pagare con la carta anche per un caffè?",
+          "exampleZh": "只买一杯咖啡也可以刷卡吗？",
+          "note": "付款方式说 con la carta 或 in contanti。也能说 pagare con il telefono，表示用手机付款。"
+        },
+        {
+          "id": "ph-136",
+          "it": "Tenga pure il resto.",
+          "zh": "零钱不用找了。",
+          "level": "A2",
+          "register": "正式/礼貌",
+          "exampleIt": "Ecco dieci euro. Tenga pure il resto.",
+          "exampleZh": "给您十欧元，零钱不用找了。",
+          "note": "此处的 resto 是找回的零钱，tenga 是对 Lei 的礼貌祈使式。单说 il resto 在其他场景也可指其余部分。"
+        },
+        {
+          "id": "ph-137",
+          "it": "Facciamo a metà?",
+          "zh": "我们一人一半吗？",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Sono ventiquattro euro in tutto. Facciamo a metà?",
+          "exampleZh": "一共二十四欧元。我们一人一半吗？",
+          "note": "a metà 适合两个人或两方平分。各自为自己点的东西付钱，可说 Ognuno paga per sé。"
+        },
+        {
+          "id": "ph-138",
+          "it": "Offro io!",
+          "zh": "我请客！／我来付！",
+          "level": "A1",
+          "register": "口语/高频",
+          "exampleIt": "Quanto ti devo per il caffè? — Niente, offro io!",
+          "exampleZh": "咖啡钱我该给你多少？——不用，我请！",
+          "note": "主语 io 放在后面可强调由自己请。说请谁喝什么可用 Ti offro un caffè。"
+        },
+        {
+          "id": "ph-139",
+          "it": "Un tavolo per due",
+          "zh": "两人桌；两位用餐",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Buonasera, avete un tavolo per due all'aperto?",
+          "exampleZh": "晚上好，请问有室外的两人桌吗？",
+          "note": "per 后可直接换人数，如 per quattro。all'aperto 指在户外，和 libero「有空位」可同时搭配。"
+        },
+        {
+          "id": "ph-140",
+          "it": "Dare un'occhiata",
+          "zh": "看一眼；随便看看",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Posso dare un'occhiata al menù prima di ordinare?",
+          "exampleZh": "我能先看一下菜单再点吗？",
+          "note": "用 a 引出看的东西，如 dare un'occhiata al menù。店员问要不要帮忙时可说 Sto solo dando un'occhiata。"
+        },
+        {
+          "id": "ph-141",
+          "it": "Posso provarlo?",
+          "zh": "我能试一下吗？／我能试穿吗？",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Mi piace questo cappotto. Posso provarlo?",
+          "exampleZh": "我喜欢这件大衣，可以试穿吗？",
+          "note": "lo 指阳性单数的 cappotto。试穿阴性单数的 giacca 用 provarla，复数用 provarli 或 provarle。"
+        },
+        {
+          "id": "ph-142",
+          "it": "Stare bene a qualcuno",
+          "zh": "穿在某人身上好看；适合某人",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Come mi sta questa giacca? — Ti sta bene, prendila!",
+          "exampleZh": "这件夹克我穿着怎么样？——挺好看的，买吧！",
+          "note": "衣服是主语，穿衣者用间接宾语，如 ti sta bene。说明尺码偏紧时可说 Ti sta stretto/a，形容词随衣物的性变化。"
+        },
+        {
+          "id": "ph-143",
+          "it": "È per un regalo.",
+          "zh": "这是买来送人的。",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "È per un regalo. Può farmi un pacchetto?",
+          "exampleZh": "这是买来送人的。能帮我包一下吗？",
+          "note": "收银员问 È per un regalo? 常是在确认要不要礼品包装。直接请求可说 Può farmi un pacchetto regalo?"
+        },
+        {
+          "id": "ph-144",
+          "it": "Mi fa lo scontrino?",
+          "zh": "能给我小票吗？",
+          "level": "A2",
+          "register": "正式/礼貌",
+          "exampleIt": "Pago in contanti. Mi fa lo scontrino, per favore?",
+          "exampleZh": "我付现金。麻烦给我小票。",
+          "note": "fa 在这里对应礼貌称呼 Lei。scontrino 常指零售小票，需要发票时则要说 fattura。"
+        },
+        {
+          "id": "ph-145",
+          "it": "A che ora chiudete?",
+          "zh": "你们几点关门？",
+          "level": "A1",
+          "register": "日常/通用",
+          "exampleIt": "Buongiorno, a che ora chiudete oggi?",
+          "exampleZh": "您好，请问你们今天几点关门？",
+          "note": "chiudete 可对店家整体说。把商店作为句子主语时可问 A che ora chiude il negozio?"
+        },
+        {
+          "id": "ph-146",
+          "it": "Lasciare un messaggio",
+          "zh": "留言；留个口信",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "La dottoressa Rossi non è in studio. Vuole lasciare un messaggio?",
+          "exampleZh": "罗西医生现在不在诊所。您要留个口信吗？",
+          "note": "电话语境中 lasciare un messaggio 可指请人转告或给语音信箱留言。发文字消息常用 mandare un messaggio。"
+        },
+        {
+          "id": "ph-147",
+          "it": "Le dispiace se…?",
+          "zh": "您介意我……吗？",
+          "level": "B1",
+          "register": "正式/礼貌",
+          "exampleIt": "Le dispiace se apro un po' la finestra?",
+          "exampleZh": "我把窗户开一点，您介意吗？",
+          "note": "这里的 Le 指礼貌称呼的对方。允许请求时可答 No, faccia pure，先说明不介意，再表示请便。"
+        },
+        {
+          "id": "ph-148",
+          "it": "Mi può aiutare?",
+          "zh": "您能帮我一下吗？",
+          "level": "A1",
+          "register": "正式/礼貌",
+          "exampleIt": "Scusi, mi può aiutare? Non trovo il binario tre.",
+          "exampleZh": "打扰一下，您能帮我吗？我找不到三号站台。",
+          "note": "在 potere 加不定式的结构里，也可以把 mi 放在不定式末尾，说 Può aiutarmi?"
+        },
+        {
+          "id": "ph-149",
+          "it": "Le faccio sapere.",
+          "zh": "我确认后告诉您。",
+          "level": "A2",
+          "register": "正式/礼貌",
+          "exampleIt": "Controllo se ho già un impegno per giovedì e poi le faccio sapere.",
+          "exampleZh": "我查一下周四有没有安排，然后告诉您。",
+          "note": "fare sapere 表示告知结果或决定。对熟人说 Ti faccio sapere。若是对方请你告知，常说 Mi faccia sapere。"
+        },
+        {
+          "id": "ph-150",
+          "it": "La ringrazio.",
+          "zh": "谢谢您。",
+          "level": "A2",
+          "register": "正式/礼貌",
+          "exampleIt": "La ringrazio per avermi richiamato così presto.",
+          "exampleZh": "谢谢您这么快给我回电话。",
+          "note": "ringraziare 的感谢对象是直接宾语，对用 Lei 称呼的人说 La ringrazio。感谢原因用 per 引出。"
+        }
+      ]
+    },
+    {
+      "id": "connectors_b1",
+      "title": "B1 表达逻辑、态度与衔接短语",
+      "level": "A2-B1",
+      "phrases": [
+        {
+          "id": "ph-151",
+          "it": "A dire il vero",
+          "zh": "说实话；其实",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "A dire il vero, preferirei mangiare a casa stasera.",
+          "exampleZh": "说实话，我今晚更想在家吃。",
+          "note": "常在修正对方的预期前先亮出自己的看法。放在句首并稍作停顿，适合引出委婉的不同意见。"
+        },
+        {
+          "id": "ph-152",
+          "it": "In effetti",
+          "zh": "确实；这么一想的确是",
+          "level": "A2",
+          "register": "书面/口语皆可",
+          "exampleIt": "Questo tavolo è un po' piccolo per sei. — In effetti, hai ragione.",
+          "exampleZh": "这张桌子坐六个人有点小。——确实，你说得对。",
+          "note": "常用来认可观察或发现已有理由支持判断。in realtà 则常引出与原先认识不同的事实。"
+        },
+        {
+          "id": "ph-153",
+          "it": "Tutto sommato",
+          "zh": "总的来说；综合来看",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "L'appartamento è piccolo, ma tutto sommato ci troviamo bene.",
+          "exampleZh": "公寓是小了点，但整体上我们住得挺舒服。",
+          "note": "衡量各方面后给出评价时用，常见框架是「某处有不足，ma tutto sommato + 总体评价」。"
+        },
+        {
+          "id": "ph-154",
+          "it": "A quanto pare",
+          "zh": "看来；据目前所知",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "A quanto pare il negozio oggi è chiuso per inventario.",
+          "exampleZh": "看来这家店今天因为盘点不开门。",
+          "note": "可根据看到的线索或听到的消息作推断，语气保留。也可放在句尾，如 Oggi è chiuso, a quanto pare。"
+        },
+        {
+          "id": "ph-155",
+          "it": "Nel caso in cui",
+          "zh": "如果发生……；万一……",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "Nel caso in cui il corriere non ti trovi a casa, può chiamare me: gli ho lasciato il mio numero.",
+          "exampleZh": "万一快递员上门时你不在，他可以打给我，我把号码留给他了。",
+          "note": "标准用法后接虚拟式，此处是 trovi。跟名词时可简化为 in caso di，如 in caso di ritardo。"
+        },
+        {
+          "id": "ph-156",
+          "it": "Per quanto riguarda",
+          "zh": "关于……；至于……",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "Per quanto riguarda il parcheggio, c'è un garage dietro l'albergo.",
+          "exampleZh": "至于停车，酒店后面有个车库。",
+          "note": "用于转到一个明确话题，后面直接接名词或代词。也可以更简短地说 Sul parcheggio。"
+        },
+        {
+          "id": "ph-157",
+          "it": "Anzi",
+          "zh": "不，应该说……；甚至更……",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Ci vediamo venerdì. Anzi, facciamo sabato: venerdì lavoro fino a tardi.",
+          "exampleZh": "我们周五见。哦，还是周六吧，我周五要工作到很晚。",
+          "note": "常用于马上修正自己刚说的话。也能把程度往上推，如 È bravo, anzi bravissimo。"
+        },
+        {
+          "id": "ph-158",
+          "it": "In realtà",
+          "zh": "实际上；其实",
+          "level": "A2",
+          "register": "书面/口语皆可",
+          "exampleIt": "Pensavo che fosse chiuso, ma in realtà era già aperto.",
+          "exampleZh": "我以为还没开门，其实已经开了。",
+          "note": "常把表面印象和实际情况对照。句首或 ma 后都很常见，如 In realtà, oggi è aperto。"
+        },
+        {
+          "id": "ph-159",
+          "it": "Comunque",
+          "zh": "总之；不管怎样",
+          "level": "A2",
+          "register": "口语/高频",
+          "exampleIt": "Forse piove. Comunque io ci vado: ho già comprato il biglietto.",
+          "exampleZh": "可能会下雨。不管怎样我都会去，票已经买了。",
+          "note": "常表示前面的情况不改变自己的决定。聊天中也可用来回到原话题或收束一段话。"
+        },
+        {
+          "id": "ph-160",
+          "it": "In ogni caso",
+          "zh": "无论如何；不管是哪种情况",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "Non so se riesco a venire. In ogni caso ti avviso entro stasera.",
+          "exampleZh": "我不知道能不能来。无论如何，我最迟今晚会告诉你。",
+          "note": "强调下一步在各种可能情形下都成立。比 comunque 意思更明确，在消息或邮件里也自然。"
+        },
+        {
+          "id": "ph-161",
+          "it": "Perciò",
+          "zh": "所以；因此",
+          "level": "A2",
+          "register": "书面/口语皆可",
+          "exampleIt": "Domani c'è sciopero, perciò parto un po' prima.",
+          "exampleZh": "明天有罢工，所以我会早点出门。",
+          "note": "根据前面的事实引出后果或决定，写作 perciò，最后一个字母带重音。"
+        },
+        {
+          "id": "ph-162",
+          "it": "Quindi",
+          "zh": "所以；那么",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Il locale è pieno. Quindi che facciamo, aspettiamo o andiamo altrove?",
+          "exampleZh": "店里满了。那我们怎么办，等着还是换一家？",
+          "note": "除了陈述结果，也常放在追问句首，引出眼下要采取的行动。"
+        },
+        {
+          "id": "ph-163",
+          "it": "Per di più",
+          "zh": "而且；再加上",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "L'autobus era in ritardo e per di più non c'era posto a sedere.",
+          "exampleZh": "公交车晚点了，而且连座位也没有。",
+          "note": "固定写成三个词。常追加一条进一步支持前面评价的情况，可以是好处，也可以是坏处。"
+        },
+        {
+          "id": "ph-164",
+          "it": "Da una parte…, dall'altra…",
+          "zh": "一方面……，另一方面……",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "Da una parte vorrei cambiare casa, dall'altra mi dispiace lasciare il quartiere.",
+          "exampleZh": "一方面我想搬家，另一方面我又舍不得离开这个街区。",
+          "note": "两部分通常提出需要权衡的两面。dall'altra 中省略了重复的 parte。"
+        },
+        {
+          "id": "ph-165",
+          "it": "D'altra parte",
+          "zh": "另一方面；话又说回来",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "Il mercato è un po' lontano. D'altra parte, lì trovo sempre frutta buona.",
+          "exampleZh": "市场是有点远。话又说回来，我总能在那里买到好吃的水果。",
+          "note": "可补充一个改变评价角度的理由。独立使用 d'altra parte 时，前面无需先说 da una parte。"
+        },
+        {
+          "id": "ph-166",
+          "it": "Al contrario",
+          "zh": "恰恰相反；反而",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "Non mi dà fastidio lavorare da casa. Al contrario, mi concentro meglio.",
+          "exampleZh": "我不觉得在家办公有什么不便。恰恰相反，我更能集中注意力。",
+          "note": "适用于后面的内容与先前印象方向相反。若只是并列两种不同的选择，用 invece 更自然。"
+        },
+        {
+          "id": "ph-167",
+          "it": "Invece di",
+          "zh": "不做……而改做……；代替……",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Invece di prendere la macchina, andiamo a piedi?",
+          "exampleZh": "我们别开车，走过去怎么样？",
+          "note": "di 后跟不定式或名词，如 invece di guidare、invece del caffè。单独的 invece 可接完整分句。"
+        },
+        {
+          "id": "ph-168",
+          "it": "Anche se",
+          "zh": "虽然；即使",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Anche se piove, esco lo stesso a fare la spesa.",
+          "exampleZh": "虽然在下雨，我还是要出去买东西。",
+          "note": "承认已知事实时可接直陈式，如 anche se piove。假设性更强时可用虚拟式，如 Anche se piovesse, uscirei。"
+        },
+        {
+          "id": "ph-169",
+          "it": "Nonostante",
+          "zh": "尽管……；即使面对……",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "Nonostante il traffico, siamo arrivati in tempo.",
+          "exampleZh": "尽管路上堵车，我们还是及时到了。",
+          "note": "可直接接名词，如 nonostante il traffico。接从句时常用虚拟式，如 nonostante ci fosse traffico。"
+        },
+        {
+          "id": "ph-170",
+          "it": "A meno che",
+          "zh": "除非……",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "Prendo il treno, a meno che non ci sia sciopero.",
+          "exampleZh": "除非有罢工，否则我就坐火车。",
+          "note": "后面用虚拟式。常见的 non 是赘词，non ci sia sciopero 在这里仍表示「有罢工」这一例外。"
+        },
+        {
+          "id": "ph-171",
+          "it": "A patto che",
+          "zh": "条件是……；只要……",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "Ti presto la bici, a patto che tu me la riporti entro le sei.",
+          "exampleZh": "自行车可以借给你，条件是你六点前还我。",
+          "note": "引出答应某事的条件，后接虚拟式。提出条件时，这句比单说 se 更强调约定。"
+        },
+        {
+          "id": "ph-172",
+          "it": "Altrimenti",
+          "zh": "否则；不然就……",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Prendi le chiavi, altrimenti resti fuori.",
+          "exampleZh": "记得拿钥匙，不然你会被锁在门外。",
+          "note": "常引出未照做的后果。也能引出备选方案，如 Prova a telefonare. Altrimenti, manda un messaggio."
+        },
+        {
+          "id": "ph-173",
+          "it": "Visto che",
+          "zh": "既然；鉴于",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "Visto che siamo già qui, passiamo anche in farmacia?",
+          "exampleZh": "既然都到这儿了，要不要顺便去趟药店？",
+          "note": "用来把对方也知道或刚获知的情况当作理由。说明一个公认事实时直接用直陈式。"
+        },
+        {
+          "id": "ph-174",
+          "it": "Man mano che",
+          "zh": "随着……逐渐；边……边……",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "Man mano che arrivano gli ospiti, facciamoli accomodare in salotto.",
+          "exampleZh": "客人陆续到的时候，我们就请他们到客厅坐。",
+          "note": "表示两个过程逐步同步推进。可以描述一次次到达带来的连续动作，也可描述数量或状态逐渐变化。"
+        },
+        {
+          "id": "ph-175",
+          "it": "Per esempio",
+          "zh": "例如；比如",
+          "level": "A2",
+          "register": "书面/口语皆可",
+          "exampleIt": "Possiamo vederci nel fine settimana, per esempio sabato pomeriggio.",
+          "exampleZh": "我们可以周末见，比如周六下午。",
+          "note": "esempio 的开头是 e，写成 per esempio。它可以引出一个可选方案，也可举例说明前面的概括。"
+        },
+        {
+          "id": "ph-176",
+          "it": "In altre parole",
+          "zh": "换句话说",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "Il preventivo non include il montaggio. In altre parole, per montarlo dobbiamo pagare a parte.",
+          "exampleZh": "报价不包含安装。换句话说，安装得另外付钱。",
+          "note": "用于把同一个意思改说得更明白。要补充新的事实，则可用 inoltre。"
+        },
+        {
+          "id": "ph-177",
+          "it": "In particolare",
+          "zh": "特别是；尤其是；具体来说",
+          "level": "B1",
+          "register": "书面/口语皆可",
+          "exampleIt": "Mi piacciono i dolci di questo bar, in particolare la torta al limone.",
+          "exampleZh": "我喜欢这家咖啡馆的甜点，尤其是柠檬蛋糕。",
+          "note": "从总体中点出一个具体对象或重点。固定形式用单数 particolare，前面无需冠词。"
+        },
+        {
+          "id": "ph-178",
+          "it": "In pratica",
+          "zh": "实际上；具体办起来就是……",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Il ritiro è su appuntamento. In pratica devi chiamare prima di passare.",
+          "exampleZh": "取件需要预约。也就是说，你过去前得先打个电话。",
+          "note": "常用来把规则或抽象信息转化成实际做法，也可口语化地总结前文。"
+        },
+        {
+          "id": "ph-179",
+          "it": "Alla fine",
+          "zh": "最后；到头来",
+          "level": "A2",
+          "register": "日常/通用",
+          "exampleIt": "Volevamo cenare fuori, ma alla fine abbiamo ordinato una pizza a casa.",
+          "exampleZh": "我们本来想出去吃晚饭，最后还是在家叫了披萨。",
+          "note": "单用 alla fine 常交代事情最终的结果。想说「在……结束时」，可以接 di，如 alla fine della lezione。"
+        },
+        {
+          "id": "ph-180",
+          "it": "Insomma",
+          "zh": "总之；说到底",
+          "level": "B1",
+          "register": "口语/高频",
+          "exampleIt": "Costa poco, è vicino alla metro e c'è anche un balcone. Insomma, a me piace.",
+          "exampleZh": "价格不高，离地铁近，还有阳台。总之，我挺喜欢。",
+          "note": "这里用来归纳前文并给结论。单独用带犹豫的 Insomma…，也可表示「一般般」或有保留。"
+        }
+      ]
+    }
+  ]
+}

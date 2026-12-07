@@ -1,0 +1,126 @@
+{
+  "format": "itpk.course",
+  "schemaVersion": 1,
+  "courseId": "it_daily_b1_v01",
+  "title": "日常意中实战学习包（A1→B1）",
+  "subtitle": "面向中国留学生的现代意大利生活口语",
+  "targetLang": "it-IT",
+  "nativeLang": "zh-CN",
+  "levelRange": [
+    "A1",
+    "B1"
+  ],
+  "version": "0.1.0",
+  "author": "T01 Project",
+  "license": "Personal / Custom",
+  "defaultAddress": "Lei",
+  "grammarBookId": "it_grammar_a1_b2_v1",
+  "stats": {
+    "modules": 10,
+    "scenes": 73,
+    "sentences": 2222,
+    "vocab": 632
+  },
+  "modules": [
+    {
+      "id": "m01",
+      "order": 1,
+      "title": "板块 1｜入门基础",
+      "level": "A1",
+      "dataPath": "modules/m01.json",
+      "sentenceCount": 460,
+      "sceneCount": 11,
+      "groupCount": 52
+    },
+    {
+      "id": "m02",
+      "order": 2,
+      "title": "板块 2｜吃喝点单",
+      "level": "A1-A2",
+      "dataPath": "modules/m02.json",
+      "sentenceCount": 217,
+      "sceneCount": 7,
+      "groupCount": 33
+    },
+    {
+      "id": "m03",
+      "order": 3,
+      "title": "板块 3｜收快递、本地采买与居家",
+      "level": "A1-A2",
+      "dataPath": "modules/m03.json",
+      "sentenceCount": 207,
+      "sceneCount": 7,
+      "groupCount": 36
+    },
+    {
+      "id": "m04",
+      "order": 4,
+      "title": "板块 4｜城市出行与交通",
+      "level": "A1-A2",
+      "dataPath": "modules/m04.json",
+      "sentenceCount": 180,
+      "sceneCount": 6,
+      "groupCount": 32
+    },
+    {
+      "id": "m05",
+      "order": 5,
+      "title": "板块 5｜旅行、住宿与景点",
+      "level": "A1-A2",
+      "dataPath": "modules/m05.json",
+      "sentenceCount": 150,
+      "sceneCount": 5,
+      "groupCount": 24
+    },
+    {
+      "id": "m06",
+      "order": 6,
+      "title": "板块 6｜高频民生与应急",
+      "level": "A1-A2",
+      "dataPath": "modules/m06.json",
+      "sentenceCount": 150,
+      "sceneCount": 5,
+      "groupCount": 27
+    },
+    {
+      "id": "m07",
+      "order": 7,
+      "title": "板块 7｜公共事务与落脚安家",
+      "level": "A2-B1",
+      "dataPath": "modules/m07.json",
+      "sentenceCount": 182,
+      "sceneCount": 6,
+      "groupCount": 31
+    },
+    {
+      "id": "m08",
+      "order": 8,
+      "title": "板块 8｜A2 社交、校园与休闲",
+      "level": "A2",
+      "dataPath": "modules/m08.json",
+      "sentenceCount": 208,
+      "sceneCount": 8,
+      "groupCount": 40
+    },
+    {
+      "id": "m09",
+      "order": 9,
+      "title": "板块 9｜B1 自然长句",
+      "level": "A2-B1",
+      "dataPath": "modules/m09.json",
+      "sentenceCount": 168,
+      "sceneCount": 6,
+      "groupCount": 25
+    },
+    {
+      "id": "m10",
+      "order": 10,
+      "title": "板块 10｜留学生备查包",
+      "level": "A2-B1",
+      "dataPath": "modules/m10.json",
+      "sentenceCount": 300,
+      "sceneCount": 12,
+      "groupCount": 48
+    }
+  ]
+}

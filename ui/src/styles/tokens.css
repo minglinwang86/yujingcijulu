@@ -1,0 +1,106 @@
+/* Design tokens：Tuscan Paper 暖纸 / 暖炭配色、尺寸、层级、字号、圆角 4 级与阴影 2 级。 */
+:root{
+  /* 暖纸：避开纯白；主/次/弱文本对底色约 14:1 / 8:1 / 5.3:1。 */
+  --c-bg:#F5F0E6; --c-surface:#FDFAF3; --c-surface-2:#F1EBDF;
+  --c-line:#E4DBCB; --c-line-strong:#CFC2AB;
+  --c-ink:#29231E; --c-ink-2:#51483F; --c-ink-3:#6E6357;
+  --c-accent:#B5563A; --c-accent-ink:#8F3F27; --c-accent-soft:#F6E4DB; --c-on-accent:#FFFDF8; --c-accent-line:#C4603F;
+  --c-playing-bg:#FBF0E6;
+  --c-speak:#4E6A39; --c-speak-bg:#E8EEDD;
+  --c-listen:#665784; --c-listen-bg:#ECE7F3;
+  --c-lei-tu:#8C6110; --c-lei-tu-bg:#F7ECD3;
+  --c-masc:#2F6E72; --c-masc-bg:#E1EEED;
+  --c-star:#C4952B; --c-focus:#B5563A;
+  --c-mark:#F7DFA6; --c-warn-bg:#FBF1D2; --c-warn:#7A5A10;
+  --c-scrim:rgba(30,22,16,.38); --c-glass:rgba(253,250,243,.82); --c-hover:#EFE8DB;
+  --c-code-bg:#F4E7DD; --c-code-line:#E8CFC0;
+
+  --f-it:"Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
+  --f-ui:system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --f-mono:ui-monospace,"Cascadia Mono",Consolas,monospace;
+
+  /* 字号 */
+  --fs-xs:.75rem; --fs-sm:.8125rem; --fs-md:.9375rem; --fs-body:1rem; --fs-lg:1.125rem; --fs-xl:1.375rem;
+  --fs-it:clamp(1.125rem,1.05rem + .4vw,1.3125rem); --lh-it:1.38; --fw-it:600;
+  --lh-body:1.6; --fs-chunk-it:1.0625rem;
+
+  /* 尺寸 */
+  --h-bar:56px; --h-topbar:44px; --h-tabbar:56px; --h-player:48px; --h-row:48px; --h-foot:26px;
+  --h-rating:64px; --h-control:36px; --hit:44px; --lead:28px;
+  --w-sidebar:280px; --w-read:720px; --w-stage:760px; --w-drawer:min(360px,86vw); --w-modal:660px;
+  --safe-t:env(safe-area-inset-top); --safe-b:env(safe-area-inset-bottom);
+  --tabbar-offset:0px;
+
+  /* 圆角 4 级、阴影 2 级 */
+  --r-lg:16px; --r-md:12px; --r-sm:8px; --r-pill:999px;
+  --sh-1:0 1px 2px rgba(60,40,20,.06);
+  --sh-2:0 2px 6px rgba(60,40,20,.06),0 18px 40px -14px rgba(60,40,20,.30);
+
+  /* 层级 */
+  --z-sticky:10; --z-bar:20; --z-player:25; --z-tabbar:30; --z-scrim:45; --z-drawer:50; --z-popover:60; --z-toast:90;
+
+  /* 间距与动效 */
+  --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px; --sp-6:32px;
+  --dur-fast:120ms; --dur:200ms; --ease:cubic-bezier(.2,.7,.2,1);
+
+  /* 句卡密度（默认 compact） */
+  --sc-py:8px; --sc-px:12px; --sc-gap:4px; --sc-border:0; --sc-shadow:none;
+
+  /* 临时兼容：views-reading.css / views-srs.css（UI-2 / UI-3 所有）仍引用的旧名，两单迁移到新 token 后整段删除。 */
+  --tb-h:var(--h-bar); --mobile-tab-h:var(--h-tabbar);
+  --c-tu:var(--c-lei-tu); --c-tu-bg:var(--c-lei-tu-bg);
+  --r-card:var(--r-lg); --r-inner:var(--r-md); --r-btn:var(--r-sm);
+  --sh-card:var(--sh-1); --sh-raise:var(--sh-2); --sh-float:var(--sh-2);
+  --fs-small:var(--fs-sm); --fs-meta:var(--fs-xs); --fs-pill:.72rem;
+
+  color-scheme:light;
+}
+html[data-density=comfortable]{ --sc-py:14px; --sc-px:18px; --sc-gap:8px; --sc-border:1px; --sc-shadow:var(--sh-1); }
+[data-theme=dark]{
+  /* 暖炭：主文本略收亮度防眩光，弱文本提亮到约 6.5:1。 */
+  --c-bg:#1A1714; --c-surface:#24201C; --c-surface-2:#2D2824;
+  --c-line:#3B342E; --c-line-strong:#51473E;
+  --c-ink:#E9E1D3; --c-ink-2:#CBC0B0; --c-ink-3:#ADA08F;
+  --c-accent:#E08A6B; --c-accent-ink:#F0A587; --c-accent-soft:#3D2A22; --c-on-accent:#1B1815; --c-accent-line:#E08A6B;
+  --c-playing-bg:#33261F;
+  --c-speak:#A8C28F; --c-speak-bg:#2C3524;
+  --c-listen:#BCAEDB; --c-listen-bg:#322C40;
+  --c-lei-tu:#E2BC6A; --c-lei-tu-bg:#3A3020;
+  --c-masc:#86C3C6; --c-masc-bg:#203436;
+  --c-star:#E2B54E; --c-focus:#E08A6B;
+  --c-mark:#5E4A1C; --c-warn-bg:#3A3020; --c-warn:#E2BC6A;
+  --c-scrim:rgba(0,0,0,.55); --c-glass:rgba(36,32,28,.84); --c-hover:#322C26;
+  --c-code-bg:#3A2A22; --c-code-line:#573A2D;
+  --sh-1:0 1px 2px rgba(0,0,0,.28);
+  --sh-2:0 2px 6px rgba(0,0,0,.32),0 18px 40px -14px rgba(0,0,0,.74);
+  color-scheme:dark;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--h-bar) + 16px)}
+html[data-overlay=modal]{overflow:hidden}
+body{
+  margin:0;min-height:100dvh;color:var(--c-ink);font:400 var(--fs-body)/var(--lh-body) var(--f-ui);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  background:var(--c-bg) fixed;
+  background-image:radial-gradient(1100px 520px at 8% -10%,color-mix(in srgb,var(--c-accent-soft) 60%,transparent),transparent 70%),
+    radial-gradient(900px 460px at 100% -5%,color-mix(in srgb,var(--c-lei-tu-bg) 45%,transparent),transparent 65%);
+}
+::selection{background:color-mix(in srgb,var(--c-accent) 26%,transparent)}
+*{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--c-line-strong) 90%,transparent) transparent}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+button:disabled{cursor:not-allowed;opacity:.5}
+:focus-visible{outline:2px solid var(--c-focus);outline-offset:2px}
+mark{background:var(--c-mark);color:inherit;border-radius:3px;padding:0 1px}
+a{color:var(--c-accent-ink)}
+[hidden]{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+@media (max-width:740px){
+  :root{ --h-bar:calc(var(--h-topbar) + var(--safe-t)); --tabbar-offset:calc(var(--h-tabbar) + var(--safe-b)); }
+  html[data-chrome=collapsed], html[data-immersive]{ --tabbar-offset:var(--safe-b); }
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "语境词句录",
+  "identifier": "com.t01.italianstudy",
+  "version": "0.2.0",
+  "build": {
+    "devUrl": "http://localhost:5173",
+    "frontendDist": "../ui/dist",
+    "beforeDevCommand": { "script": "npm --prefix ../ui run dev", "cwd": "." },
+    "beforeBuildCommand": { "script": "npm --prefix ../ui run build", "cwd": "." }
+  },
+  "app": {
+    "windows": [
+      { "label": "main", "title": "语境词句录", "width": 1180, "height": 800 }
+    ],
+    "security": {
+      "assetProtocol": {
+        "enable": true,
+        "scope": ["$RESOURCE/**", "$APPDATA/**", "../app/audio/**", "../../app/audio/**"]
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "msi", "app", "dmg", "deb", "appimage"],
+    "category": "Education",
+    "publisher": "Minglin Wang <minglinwang86@gmail.com>",
+    "copyright": "Copyright © 2026 Minglin Wang (minglinwang86@gmail.com)",
+    "shortDescription": "语境词句录 · 实用型多语种学习工具 (minglinwang86@gmail.com)",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "resources": {
+      "../assets-built/courses": "courses",
+      "../assets-built/grammar": "grammar",
+      "../assets-built/wordbooks": "wordbooks",
+      "../assets-built/phrases": "phrases",
+      "../assets-built/credits": "credits",
+      "../../app/audio": "audio"
+    },
+    "windows": {
+      "webviewInstallMode": { "type": "downloadBootstrapper" },
+      "nsis": { "installMode": "currentUser", "languages": ["SimpChinese", "English"], "installerIcon": "icons/icon.ico" }
+    },
+    "macOS": {
+      "minimumSystemVersion": "10.15"
+    }
+  }
+}
