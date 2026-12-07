@@ -1,12 +1,10 @@
 # 语境词句录
 
-用真实场景学词句，再用闪卡复习。语境词句录是面向开源发布的实用型多语种学习软件，原生端使用 **Tauri 2、Rust FSRS-6 和 SQLite WAL**，在设备上保存学习进度。
-
-内置一套覆盖 **意大利语 A1–B2** 的默认学习素材。生活口语课程、分级词本和高频短语覆盖 A1–B1，语法书覆盖 A1–B2。课程带有意中例句、词表、拆句、课程词典和录音资源。用标准 JSON 就能接入法语、西语、日语、英语等语种，无需编写应用代码。
+语境词句录是一款面向中文使用者的开源语言学习软件，内置生活意大利语教材。无论是准备赴意大利，还是已经在当地生活或留学，都可以按要办的事选一节课，练习自己怎么开口、对方可能怎么回答，再用闪卡复习遇到的词句。
 
 ## 下载与安装
 
-打开 [GitHub Releases](../../releases)，展开对应版本的 **Assets**。
+V0.2.0 是测试版。选择对应平台，在发布页的 **Assets** 中下载安装包。[下载 V0.2.0](https://github.com/minglinwang86/yujingcijulu/releases/tag/v0.2.0) · [查看所有版本](https://github.com/minglinwang86/yujingcijulu/releases)
 
 | 平台 | 安装包 | 安装方式 |
 | --- | --- | --- |
@@ -14,6 +12,31 @@
 | macOS | `study-app-macos.dmg` | 打开磁盘映像，将应用拖入「应用程序」。以发行版本所用的 Mac 芯片架构为准。 |
 | Linux | `study-app-linux.AppImage`、`study-app-linux.deb` | AppImage 执行 `chmod +x study-app-linux.AppImage` 后运行。Debian／Ubuntu 可用 `sudo apt install ./study-app-linux.deb` 安装。 |
 | Android | `study-app-android-arm64.apk` | 在 ARM64 设备上打开 APK，按系统提示授权该文件来源安装。也可运行 `adb install study-app-android-arm64.apk`。 |
+
+## 内置意大利语教材
+
+V0.2.0 的生活口语课程从 A1 练到 B1，含 **10 个板块、73 个课程单元、2,222 条意中对照例句**。课程从拼读和基础表达讲起，涵盖点单、收快递、购物、买票换乘、住宿、药店问药、邮寄居留材料和校园沟通。例句以日常能用上的简短口语为主，B1 单元也练习叙述经历、表达观点和委婉请求。**2,222 条例句均配有逐句拆解和离线音频**，可点读、跟读和查词。
+
+| 场景 | 课内例句 | 中文 |
+| --- | --- | --- |
+| 餐厅分开结账 | *Conti separati, per favore.* | 麻烦分开结账。 |
+| 在肉店提出具体要求 | *Avete delle sovracosce di pollo disossate e senza pelle?* | 有去骨去皮的鸡腿排吗？ |
+| 办手续时听懂补件要求 | *Deve portare il documento che manca.* | 您得把缺的那份材料补交一下。 |
+
+| 配套素材 | V0.2.0 收录内容 |
+| --- | --- |
+| 分级词本 | A1–B1 共 **704 词**，均有离线发音 |
+| 高频短语 | **180 条**常用短语与固定搭配 |
+| 离线词典 | **3,089 个词条**，均有中文释义和离线发音 |
+| 语法书 | **32 章**，覆盖 A1–B2，可按语法点查找课程例句 |
+
+### 教材是怎么做的
+
+1. 先梳理在意大利日常生活中会遇到的沟通场景，再用 AI 参考公开教学资料，按场景编写意中对照例句和逐句拆解。语法部分参考了 Wikibooks 和 Treccani 等资料。
+2. 用 Antigravity、Codex 和 Claude Code 分轮审校，检查意大利语说法是否自然、敬称和语气是否合适、中文译文和语法解释是否准确。
+3. 用 Google Cloud Gemini 2.5 Flash TTS 为课程例句逐句生成意大利语朗读，再核对文本与配音的对应关系。词典还收录了 **856 条 Lingua Libre 真人发音**。[素材来源、许可与录音署名](assets-built/credits/README.md)
+
+欢迎试用。如果哪句话听起来不自然，或还有想练的生活场景，可以在 GitHub 留下意见。[GitHub Issues](https://github.com/minglinwang86/yujingcijulu/issues)
 
 ## 六个学习视图
 
@@ -28,12 +51,16 @@
 
 ## 文档
 
+用标准 JSON 就能接入法语、西语、日语、英语等语种，无需编写应用代码。
+
 - [用户上手手册](docs/USER_GUIDE.md)
 - [多语种扩展包制作与导入规范 v1](docs/PACK_AUTHORING_GUIDE.md)
 - [AI 学习素材包创作提示词](docs/AI_CONTENT_PACK_PROMPT.md)
 - [课程、词典、语法书、词本和短语包 JSON Schema](schemas/)
 
 ## 本地开发与自编译
+
+原生端使用 **Tauri 2、Rust FSRS-6 和 SQLite WAL**，在设备上保存学习进度。
 
 安装 Rust stable、Node.js 24 和 npm。开发平台还需准备下表中的原生工具。[Tauri 2 开发环境](https://v2.tauri.app/start/prerequisites/)
 
