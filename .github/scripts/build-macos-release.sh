@@ -69,7 +69,7 @@ if [[ $# -ne 1 ]]; then
 fi
 app="$1"
 executable=$(plutil -extract CFBundleExecutable raw -o - "$app/Contents/Info.plist")
-lipo -verify_arch arm64 "$app/Contents/MacOS/$executable"
+lipo "$app/Contents/MacOS/$executable" -verify_arch arm64
 codesign --verify --deep --strict --verbose=2 "$app"
 if [[ "$notarize" == true ]]; then
   metadata=$(codesign --display --verbose=4 "$app" 2>&1)
