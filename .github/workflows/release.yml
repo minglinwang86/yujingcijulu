@@ -2,6 +2,11 @@ name: Tauri release builds
 
 on:
   workflow_dispatch:
+    inputs:
+      publish_release:
+        description: Publish installers as a GitHub Release
+        type: boolean
+        default: true
   push:
     tags: ['v*']
 
@@ -148,13 +153,25 @@ jobs:
       - name: Install frontend dependencies
         run: npm --prefix ui ci
       - name: Build native bundles
+        if: runner.os != 'macOS'
         shell: bash
         env:
           STUDY_BUNDLES: ${{ matrix.bundles }}
         run: |
           npx --yes --package="@tauri-apps/cli@$TAURI_CLI_VERSION" -- tauri build \
             --ci --bundles "$STUDY_BUNDLES" -- --locked
+      - name: Build and verify macOS disk image
+        if: runner.os == 'macOS'
+        shell: bash
+        env:
+          APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
+          APPLE_CERTIFICATE_PASSWORD: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
+          APPLE_API_KEY: ${{ secrets.APPLE_API_KEY }}
+          APPLE_API_ISSUER: ${{ secrets.APPLE_API_ISSUER }}
+          APPLE_API_PRIVATE_KEY: ${{ secrets.APPLE_API_PRIVATE_KEY }}
+        run: bash .github/scripts/build-macos-release.sh
       - name: Collect required installers
+        if: runner.os != 'macOS'
         shell: bash
         env:
           STUDY_PLATFORM: ${{ matrix.platform }}
@@ -175,7 +192,6 @@ jobs:
               collect study-app-linux.deb target/release/bundle/deb/*.deb
               collect study-app-linux.AppImage target/release/bundle/appimage/*.AppImage
               ;;
-            macos) collect study-app-macos.dmg target/release/bundle/dmg/*.dmg ;;
             windows) collect study-app-windows.exe target/release/bundle/nsis/*.exe ;;
           esac
       - uses: actions/upload-artifact@v4
@@ -303,6 +319,7 @@ jobs:
   publish:
     name: Publish GitHub Release
     needs: [desktop, android]
+    if: github.event_name != 'workflow_dispatch' || inputs.publish_release
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -317,9 +334,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          shopt -s nullglob
+          macos=(artifacts/study-release-macos/study-app-macos*.dmg)
+          [[ ${#macos[@]} -eq 1 ]]
           assets=(
             artifacts/study-release-windows/study-app-windows.exe
-            artifacts/study-release-macos/study-app-macos.dmg
+            "${macos[0]}"
             artifacts/study-release-linux/study-app-linux.AppImage
             artifacts/study-release-linux/study-app-linux.deb
             artifacts/study-release-android/study-app-android-arm64.apk

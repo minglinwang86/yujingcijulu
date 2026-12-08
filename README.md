@@ -9,9 +9,19 @@ V0.2.0 是测试版。选择对应平台，在发布页的 **Assets** 中下载�
 | 平台 | 安装包 | 安装方式 |
 | --- | --- | --- |
 | Windows 11 | `study-app-windows.exe` | 双击 NSIS 安装包，按当前用户安装。轻量安装包使用 Win11 自带的 WebView2 Runtime，缺少时安装器会尝试联网下载引导程序，也可手动安装。[微软 WebView2 官方下载](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section) |
-| macOS | `study-app-macos.dmg` | 打开磁盘映像，将应用拖入「应用程序」。以发行版本所用的 Mac 芯片架构为准。 |
+| macOS | `study-app-macos.dmg` | V0.2.0 仅适用于 Apple 芯片的 Mac。首次安装请参阅下方的 macOS 试用说明。 |
 | Linux | `study-app-linux.AppImage`、`study-app-linux.deb` | AppImage 执行 `chmod +x study-app-linux.AppImage` 后运行。Debian／Ubuntu 可用 `sudo apt install ./study-app-linux.deb` 安装。 |
 | Android | `study-app-android-arm64.apk` | 在 ARM64 设备上打开 APK，按系统提示授权该文件来源安装。也可运行 `adb install study-app-android-arm64.apk`。 |
+
+### macOS V0.2.0 试用说明
+
+V0.2.0 的 DMG 尚未使用 Apple Developer ID 签名或通过 Apple 公证。通过浏览器下载后，macOS 可能提示应用「已损坏，无法打开」。请从项目的 GitHub 发布页下载，并核对磁盘映像的 SHA-256。若文件保存在「下载」目录，可在终端运行：
+
+~~~bash
+shasum -a 256 "$HOME/Downloads/study-app-macos.dmg"
+~~~
+
+V0.2.0 应得到 `37642fe316583a0eb3e649368059f477090971ebe1598ce0487123813ec9b33b`。校验一致后，打开 DMG，把「语境词句录」拖到「应用程序」，推出磁盘映像，再从「应用程序」尝试打开。若被拦截，可在 **系统设置 → 隐私与安全性** 中查看是否有该应用的「仍要打开」。如果按钮未出现或确认后仍无法打开，请在 Issues 附上 macOS 版本、芯片类型和提示截图。[Apple 安装指引](https://support.apple.com/zh-cn/102445) · [项目反馈](https://github.com/minglinwang86/yujingcijulu/issues)
 
 ## 内置意大利语教材
 
@@ -120,7 +130,9 @@ node "$tauri_cli" android build --apk --debug --target aarch64 --split-per-abi
 
 ## GitHub 发布
 
-推送 `v*` 标签，例如 `v0.2.0`，可触发四端构建。也可在 **Actions → Tauri release builds → Run workflow** 手动运行。从分支手动运行时，产物进入 `v<应用版本>-manual.<运行 ID>` 预发布。选择已有标签时使用对应版本。五个安装包全部就绪后才发布，同一版本重跑会更新同名附件。[发布流水线](.github/workflows/release.yml)
+推送 `v*` 标签，例如 `v0.2.0`，可触发四端构建。也可在 **Actions → Tauri release builds → Run workflow** 手动运行。取消勾选 `publish_release` 时，安装包仅保存在该次 Actions 运行的 Artifacts。开启发布时，从分支运行会创建 `v<应用版本>-manual.<运行 ID>` 预发布，选择已有标签时使用对应版本。五个安装包全部就绪后才发布，同一版本重跑会更新同名附件。[发布流水线](.github/workflows/release.yml)
+
+macOS 可在 Actions Secrets 中配置 `APPLE_CERTIFICATE`（Base64 格式的 Developer ID Application `.p12`）、`APPLE_CERTIFICATE_PASSWORD`、`APPLE_API_KEY`（App Store Connect Key ID）、`APPLE_API_ISSUER` 和 `APPLE_API_PRIVATE_KEY`（`.p8` 内容）。配置后，流水线会检查应用和 DMG 的签名与公证。五项均缺省时，Apple 芯片版应用使用临时签名，发布附件为 `study-app-macos-adhoc.dmg`。[Tauri macOS 签名](https://v2.tauri.app/distribute/sign/macos/)
 
 正式标签需配置 `ANDROID_KEYSTORE_BASE64`、`ANDROID_KEYSTORE_PASSWORD`、`ANDROID_KEY_ALIAS` 和 `ANDROID_KEY_PASSWORD` 四项仓库 Actions Secrets。沿用同一签名可覆盖升级。可在 Actions Variables 配置 `STUDY_ANDROID_CERT_SHA256` 来核对 APK 签名证书。分支手动构建在四项 Secrets 全部缺省时可使用临时签名，用于首次安装测试。
 
@@ -135,4 +147,4 @@ Copyright © 2026 Minglin Wang。联系作者请写信至 [minglinwang86@gmail.c
 ## 边界与限制说明
 
 - 默认录音归档覆盖内置素材的全部 5,340 个录音引用。内置意中词典的 3,089 个词条均有离线发音。外部内容包缺录音时，应用可尝试系统朗读。
-- 当前流水线提供桌面平台的原生安装包。macOS 公证和 Windows Authenticode 签名依赖对应平台发布证书与配置。
+- Windows Authenticode 签名依赖该平台的发布证书与配置。
